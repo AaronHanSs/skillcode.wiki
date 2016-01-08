@@ -1,1 +1,1 @@
-# Bienvenue sur me wiki skillcode !
+# Bienvenue sur me wiki SkillCode !
