@@ -160,14 +160,13 @@ ex. de syntaxe avec insertion de tableau : `({name: "Johansson", prenom: "Scarle
 
 **Insérer un document dans une collection:**
 
-`db.<nomdelacollection>.insertOne(`
-> 
-`   {`
-`      name: "Pierre",`
-      `age: 20,`
-      `status: "etudiant"`
-   `}`
-`)`
+>`db.<nomdelacollection>.insertOne(`
+ 
+>  `{`
+>      `name: "Pierre",`
+>     `age: 20,`
+>      `status: "etudiant"`
+>   `})`
 
 **Insérer plusieurs documents :**
 
