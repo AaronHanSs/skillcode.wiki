@@ -36,7 +36,7 @@ if test -f /sys/kernel/mm/transparent_hugepage/defrag; then
    echo never > /sys/kernel/mm/transparent_hugepage/defrag
 fi*
 
-**message d'erreur possible:**
+**message d'erreur:**
 
 *MongoDB shell version: 3.2.3
    connecting to: test
