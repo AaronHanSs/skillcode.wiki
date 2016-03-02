@@ -153,7 +153,7 @@ Pour supprimer les valeurs par défaut:
 
 ####Supprimer une Table  
 
-`DROP TABLE *tablename*`  
+`DROP TABLE tablename`  
 
 ###Les DATAS  
 ####Insérer des DATAS
