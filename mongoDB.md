@@ -32,7 +32,7 @@ Particularités de MongoDB :
 *2015-03-06T21:01:15.526-0800 I CONTROL  [initandlisten] ** WARNING: /sys/kernel/mm/transparent_hugepage/defrag is 'always'.
 2015-03-06T21:01:15.526-0800 I CONTROL  [initandlisten] **        We suggest setting it to 'never'*
 
-**SOLUTION :**
+**résolution :**
 
 *sudo nano /etc/init/mongod.conf*
 
@@ -60,7 +60,7 @@ fi*
 
 L'erreur est apparue car un processus fantôme était encore actif sur le port 27017, donc impossible de le réutiliser pour lancer un nouveau shell mongo.
 
-**SOLUTION :**
+**résolution :**
 
 *Reboot l'ordinateur*
 
