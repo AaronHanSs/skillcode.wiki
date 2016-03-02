@@ -11,8 +11,29 @@
 4. Installer la dernière version stable de MongoDB:
 `sudo apt-get install -y mongodb-org`
 
-*Messages d'avertissements/erreurs possibles et solutions :*
+**Messages d'avertissements/erreurs possibles et solutions :**
 
 **message d'erreur:**
+
+*2015-03-06T21:01:15.526-0800 I CONTROL  [initandlisten] ** WARNING: /sys/kernel/mm/transparent_hugepage/defrag is 'always'.
+2015-03-06T21:01:15.526-0800 I CONTROL  [initandlisten] **        We suggest setting it to 'never'*
+
+**SOLUTION :**
+
+*sudo nano /etc/init/mongod.conf*
+
+*entre 
+chown $DEAMONUSER /var/run/mongodb.pid
+et
+end script*
+
+**copier**
+
+*if test -f /sys/kernel/mm/transparent_hugepage/enabled; then
+   echo never > /sys/kernel/mm/transparent_hugepage/enabled
+fi
+if test -f /sys/kernel/mm/transparent_hugepage/defrag; then
+   echo never > /sys/kernel/mm/transparent_hugepage/defrag
+fi*
 
 #Utilisation
