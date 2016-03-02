@@ -11,4 +11,8 @@
 4. Installer la dernière version stable de MongoDB:
 `sudo apt-get install -y mongodb-org`
 
+*Messages d'avertissements/erreurs possibles et solutions :*
+
+**message d'erreur:**
+
 #Utilisation
