@@ -80,7 +80,8 @@ Supprimer un rôle:
 
 Depuis le shell:  
 `createdb dbname`  
-`createdb -O rolename dbname`  Pour créer une DB pour un autre rôle  
+`createdb -O rolename dbname`    
+Pour créer une DB pour un autre rôle  
 Depuis les commandes SQL:  
 `CREATE DATABASE dbname;`  
 `CREATE DATABASE dbname OWNER rolename;`  
