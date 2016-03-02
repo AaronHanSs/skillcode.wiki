@@ -4,13 +4,13 @@ MongoDB est un système moderne de gestion de base de données NoSQL, en open so
 
 Particularités de MongoDB :
  
-1. moteur NoSQL : il gère différemment les données, il n'y a pas de relation entre elles, à l'instar de MySQL. Les données sont indépendantes.
+* moteur NoSQL : il gère différemment les données, il n'y a pas de relation entre elles, à l'instar de MySQL, les données sont indépendantes.
 
-2. moteur orienté document : la manipulation se fait directement sur les documents.
+* moteur orienté document : la manipulation se fait directement sur les documents.
 
-3. moteur élastique : conçut pour fonctionner sur le cloud, il a de large capacité et est élastique (ajout/suppression de machines aisément selon les capacités nécessaires).
+* moteur élastique : conçut pour fonctionner sur le cloud, il a de large capacité et est élastique (ajout/suppression de machines aisément selon les capacités nécessaires).
 
-Les documents sont crées en format JSON (JavaScript Object Notation) qui ont une structure spécifique des données.
+* les documents sont crées en format JSON (JavaScript Object Notation) qui ont une structure spécifique des données.
 
 #Installation
 1. Importer la clé publique utilisée par le système de gestion des paquets:
