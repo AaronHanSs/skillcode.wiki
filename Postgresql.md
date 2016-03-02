@@ -6,25 +6,23 @@ A l'écriture de ce wiki, la version stable la plus récente est la 9.5
 
 ##PostgreSQL fournit :
 
---un langage d'administration (création de base, d'utilisateurs)
+- un langage d'administration (création de base, d'utilisateurs)
 
---un langage d'interrogation de données basé conforme à SQL
+- un langage d'interrogation de données basé conforme à SQL
 
---des extensions C, C++, perl, php, python, Ruby, etc.
+- des extensions C, C++, perl, php, python, Ruby, etc.
 
 ##Comparaison postgresql/mysql
 
--Mysql plus rapide pour les petits volumes (inférieur à 1G environ)
+- Mysql est plus rapide pour les petits volumes de données (inférieur à 1G environ)
 
--Mysql plus jeune
+- Mysql est plus jeune
 
--Postgresql plus ancien, plus de fonctionnalités, plus "carré", meilleure cohérence
+- Postgresql est plus ancien, a plus de fonctionnalités, est plus respecte ieux les normes SQL, a une meilleure cohérence
 
--Postgresql respecte fortement les normes SQL
+- Postgresql est plus complexe à configurer
 
--Postgresql plus complexe à configurer
-
--Communauté postgresql plus active
+- Communauté postgresql est plus active
 
 
 ##Install and configuration
