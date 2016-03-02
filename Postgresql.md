@@ -35,128 +35,142 @@ sudo apt-get install postgresql postgresql-contrib  *<=  installe des fonctionna
 
 sudo apt-get install postgresql-(version)  *<= pour choisir sa version*  
 
-##Connexion / Création & suppression de Rôle  
+###Connexion / Création & suppression de Rôle  
 Le rôle par défaut est “postgres”  
 ####En local:  
-	Pour se connecter sous ce rôle:  
-sudo -i -u postgres   
-	Une fois connecté, pour créer un nouveau rôle:  
+	- Pour se connecter sous ce rôle:  
+`sudo -i -u postgres`   
+	- Une fois connecté, pour créer un nouveau rôle:  
 
-createuser –interactive (choix du nom, superuser ou non, créateur de DB ou non, créateur de nouveaux rôles ou non)  
+`createuser –interactive` (choix du nom, superuser ou non, créateur de DB ou non, créateur de nouveaux rôles ou non)  
 	Pour afficher tous les rôles:  
 
-psql  <= pour entrer dans l'invite de commande postgres  
-\du   
-\q <= pour quitter l'invite de commandes  
-exit pour revenir sous l'utilisateur principal  
+`psql` <= pour entrer dans l'invite de commande postgres  
+`\du`   
+`\q` <= pour quitter l'invite de commandes  
+`exit` pour revenir sous l'utilisateur principal  
 
 ####Sur serveur:  
-Ssh example@vps233000.ovh.net <= pour se connecter au serveur  
+`Ssh example@vps233000.ovh.net` <= pour se connecter au serveur  
 Même procédure:  
 Pour se connecter sous ce rôle:  
-sudo -i -u postgres  
+`sudo -i -u postgres`  
 	Une fois connecté, pour créer un nouveau rôle:  
-createuser –interactive (choix du nom, superuser ou non, créateur de DB ou non, créateur de nouveaux rôles ou non)  
+`createuser –interactive` (choix du nom, superuser ou non, créateur de DB ou non, créateur de nouveaux rôles ou non)  
 	Pour afficher tous les rôles:  
-psql  <= pour entrer dans l'invite de commande postgres  
-\du  
-\q <= pour quitter l'invite de commandes  
-exit pour revenir sous l'utilisateur principal  
+`psql`  <= pour entrer dans l'invite de commande postgres  
+`\du`  
+`\q` <= pour quitter l'invite de commandes  
+`exit` pour revenir sous l'utilisateur principal  
 
 ####Dans l'invite de commande psql, on peut également créer des rôles en leur spécifiant des attributs/des permissions  
-CREATE ROLE name LOGIN;  
-CREATE USER name;  
+`CREATE ROLE name LOGIN;`  
+`CREATE USER name ;`  
 (CREATE USER est équivalent à CREATE ROLE sauf que CREATE USER intègre LOGIN par défaut, alors que CREATE ROLE non.)  
 
-CREATE ROLE name SUPERUSER;  <= pour créer un super-utilisateur  
-CREATE ROLE name CREATEDB;   <= pour lui permettre de créer des DB  
-CREATE ROLE name CREATEROLE; <= pour lui permettre de créer d'autres rôles  
+`CREATE ROLE name SUPERUSER;`  <= pour créer un super-utilisateur  
+`CREATE ROLE name CREATEDB;`   <= pour lui permettre de créer des DB  
+`CREATE ROLE name CREATEROLE;` <= pour lui permettre de créer d'autres rôles  
 
 Supprimer un rôle:  
-DROP ROLE name;  
-
-
+`DROP ROLE name;`  
 
 ###Gestion de Database  
 #####Créer une Database  
 
 Depuis le shell:  
-createdb dbname  
-createdb -O rolename dbname  Pour créer une DB pour un autre rôle  
+`createdb dbname`  
+`createdb -O rolename dbname`  Pour créer une DB pour un autre rôle  
 Depuis les commandes SQL:  
-CREATE DATABASE dbname;  
-CREATE DATABASE dbname OWNER rolename;  
+`CREATE DATABASE dbname;`  
+`CREATE DATABASE dbname OWNER rolename;`  
 
 #####Supprimer une Database  
 Depuis le shell:  
 
-dropdb dbname  
+`dropdb dbname`  
 
 Depuis l'invite de commande SQL:  
 
-DROP DATABASE dbname;  
+`DROP DATABASE dbname;`  
 
 #####Lister les Database  
 Depuis l'invite de commande SQL:  
 
-\l  
+`\l`  
 
-:q pour sortir  
+`:q` pour sortir  
 ####Accéder à une Database  
-Psql dbname  
+`Psql dbname`  
 
 
 ###Gestion des tables  
 ####Créer une nouvealle Table  
 Examples:  
-CREATE TABLE weather (  
+`CREATE TABLE weather (  
     city            varchar(80),  
     temp_lo         int,           -- low temperature  
     temp_hi         int,           -- high temperature  
     prcp            real,          -- precipitation  
     date            date
-);
-CREATE TABLE cities (  
+);`
+`CREATE TABLE cities (  
     name            varchar(80),  
     location        point  
-);
+);`
 ####Updates  
-UPDATE weather  
+`UPDATE weather  
     SET temp_hi = temp_hi - 2,  temp_lo = temp_lo – 2  
-    WHERE date > '1994-11-28';  
+    WHERE date > '1994-11-28';`  
 ####Suppression de données  
 
-DELETE FROM weather WHERE city = 'Hayward'; <= supprimera toutes les valeurs de la ligne  
+`DELETE FROM weather WHERE city = 'Hayward';` <= supprimera toutes les valeurs de la ligne  
 
-DELETE FROM tablename; <= supprimera toutes les données de la table  
+`DELETE FROM tablename;` <= supprimera toutes les données de la table  
 ###Modifier une Table  
 ####Ajouter une colonne  
-ALTER TABLE products ADD COLUMN description text;  
+`ALTER TABLE products ADD COLUMN description text;`  
 Où products est le nom de la table, description le nom de la colonne et text le type de data  
 ####Supprimer une colonne  
-ALTER TABLE products DROP COLUMN description;  
+`ALTER TABLE products DROP COLUMN description;`  
 ####Changer la valeur par défaut d'une colonne  
-ALTER TABLE products ALTER COLUMN price SET DEFAULT 7.77;  
+`ALTER TABLE products ALTER COLUMN price SET DEFAULT 7.77;`  
 Cette commande n'affectera pas les valeurs déjà présentes, seulement les futures valeurs.  
 
 Pour supprimer les valeurs par défaut:  
-ALTER TABLE products ALTER COLUMN price DROP DEFAULT;  
+`ALTER TABLE products ALTER COLUMN price DROP DEFAULT;`  
 
 ####Changer le type de Data d'une colonne  
-ALTER TABLE products ALTER COLUMN price TYPE numeric(10,2);  
+`ALTER TABLE products ALTER COLUMN price TYPE numeric(10,2);`  
 
 ####Renommer une colonne  
-ALTER TABLE products RENAME COLUMN product_no TO product_number;  
+`ALTER TABLE products RENAME COLUMN product_no TO product_number;`  
 
 ####Renommer une Table  
-ALTER TABLE products RENAME TO items;  
+`ALTER TABLE products RENAME TO items;`  
 
 ####Supprimer une Table  
 
-DROP TABLE *tablename*  
+`DROP TABLE *tablename*`  
 
+###Les DATAS  
+####Insérer des DATAS
 
-###Type de Data  
+Pour insérer une ligne dans le tableau :  
+
+`INSERT INTO products (product_no, name, price) VALUES (1, 'Cheese', 9.99);
+`
+Si il manque des valeurs pour certaines colonnes, il est possible de les omettre :  
+`INSERT INTO products VALUES (1, 'Cheese');
+`
+Il est possible d'insérer de multiples lignes en une seule commande :  
+`INSERT INTO products (product_no, name, price) VALUES
+    (1, 'Cheese', 9.99),
+    (2, 'Bread', 1.99),
+    (3, 'Milk', 2.99);
+`
+
+####Type de Data  
 http://www.postgresql.org/docs/9.4/static/datatype.html  
 
 *Sources: http://www.postgresql.org/docs/9.4/static/index.html*  
