@@ -1,4 +1,4 @@
-![logo postgresql](http://www.postgresql.org/media/img/docs/hdr_logo.png)
+![logo postgresql](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSD-YGVJJlJPpezsRMmqZOwXXgXN_8nlFgNVKwJH2zvh-TsjMn8)
 #PostgreSQL
 
 PostgreSQL est un systèmes de gestion de bases de données relationnelles (SGDBR), OpenSource, développé à l'origine par l'université de Berkeley. Successeur du projet de base de données Ingres développé par Michael Stonebraker, PostgreSQL résulte de la contraction de POST-INGRES.
