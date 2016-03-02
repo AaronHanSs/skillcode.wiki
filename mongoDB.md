@@ -91,11 +91,9 @@ Création userAdmin : `db.createUser(
 **Création de l'user d'une db**
 
 Création ou entrée dans la db : 
-
 `use <nomdatabase>`
 
 Création de l'user:
-
 `db.createUser(
      {
        user: "<nameUser>",
