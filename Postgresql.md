@@ -25,43 +25,43 @@ A l'écriture de ce wiki, la version stable la plus récente est la 9.5
 - Communauté postgresql est plus active
 
 
-##Install and configuration
+##Install and configuration  
 
-sudo apt-get update
+sudo apt-get update  
 
-sudo apt-get install postgresql
+sudo apt-get install postgresql  
 
-sudo apt-get install postgresql postgresql-contrib  *<=  installe des fonctionnalités et utilitaires supplémentaires*
+sudo apt-get install postgresql postgresql-contrib  *<=  installe des fonctionnalités et utilitaires supplémentaires*  
 
-sudo apt-get install postgresql-(version)  *<= pour choisir sa version*
+sudo apt-get install postgresql-(version)  *<= pour choisir sa version*  
 
-##Connexion / Création & suppression de Rôle
+##Connexion / Création & suppression de Rôle  
 Le rôle par défaut est “postgres”  
 ####En local:  
 	Pour se connecter sous ce rôle:  
 sudo -i -u postgres   
 	Une fois connecté, pour créer un nouveau rôle:  
 
-createuser –interactive (choix du nom, superuser ou non, créateur de DB ou non, créateur de nouveaux rôles ou non)    
+createuser –interactive (choix du nom, superuser ou non, créateur de DB ou non, créateur de nouveaux rôles ou non)  
 	Pour afficher tous les rôles:  
 
 psql  <= pour entrer dans l'invite de commande postgres  
 \du   
-\q <= pour quitter l'invite de commandes    
+\q <= pour quitter l'invite de commandes  
 exit pour revenir sous l'utilisateur principal  
 
-####Sur serveur:
-Ssh example@vps233000.ovh.net <= pour se connecter au serveur 
-Même procédure:
-Pour se connecter sous ce rôle:
-sudo -i -u postgres 
+####Sur serveur:  
+Ssh example@vps233000.ovh.net <= pour se connecter au serveur  
+Même procédure:  
+Pour se connecter sous ce rôle:  
+sudo -i -u postgres  
 	Une fois connecté, pour créer un nouveau rôle:  
-createuser –interactive (choix du nom, superuser ou non, créateur de DB ou non, créateur de nouveaux rôles ou non)
+createuser –interactive (choix du nom, superuser ou non, créateur de DB ou non, créateur de nouveaux rôles ou non)  
 	Pour afficher tous les rôles:  
-psql  <= pour entrer dans l'invite de commande postgres
-\du 
-\q <= pour quitter l'invite de commandes
-exit pour revenir sous l'utilisateur principal
+psql  <= pour entrer dans l'invite de commande postgres  
+\du  
+\q <= pour quitter l'invite de commandes  
+exit pour revenir sous l'utilisateur principal  
 
 ####Dans l'invite de commande psql, on peut également créer des rôles en leur spécifiant des attributs/des permissions  
 CREATE ROLE name LOGIN;  
@@ -117,46 +117,46 @@ CREATE TABLE weather (
     date            date
 );
 CREATE TABLE cities (  
-    name            varchar(80),
-    location        point
+    name            varchar(80),  
+    location        point  
 );
-####Updates
-UPDATE weather
-    SET temp_hi = temp_hi - 2,  temp_lo = temp_lo - 2
-    WHERE date > '1994-11-28';
-####Suppression de données
+####Updates  
+UPDATE weather  
+    SET temp_hi = temp_hi - 2,  temp_lo = temp_lo – 2  
+    WHERE date > '1994-11-28';  
+####Suppression de données  
 
-DELETE FROM weather WHERE city = 'Hayward'; <= supprimera toutes les valeurs de la ligne 
+DELETE FROM weather WHERE city = 'Hayward'; <= supprimera toutes les valeurs de la ligne  
 
-DELETE FROM tablename; <= supprimera toutes les données de la table
-###Modifier une Table
-####Ajouter une colonne
-ALTER TABLE products ADD COLUMN description text;
-Où products est le nom de la table, description le nom de la colonne et text le type de data
-####Supprimer une colonne
-ALTER TABLE products DROP COLUMN description;
-####Changer la valeur par défaut d'une colonne
-ALTER TABLE products ALTER COLUMN price SET DEFAULT 7.77;
-Cette commande n'affectera pas les valeurs déjà présentes, seulement les futures valeurs.
+DELETE FROM tablename; <= supprimera toutes les données de la table  
+###Modifier une Table  
+####Ajouter une colonne  
+ALTER TABLE products ADD COLUMN description text;  
+Où products est le nom de la table, description le nom de la colonne et text le type de data  
+####Supprimer une colonne  
+ALTER TABLE products DROP COLUMN description;  
+####Changer la valeur par défaut d'une colonne  
+ALTER TABLE products ALTER COLUMN price SET DEFAULT 7.77;  
+Cette commande n'affectera pas les valeurs déjà présentes, seulement les futures valeurs.  
 
-Pour supprimer les valeurs par défaut:
-ALTER TABLE products ALTER COLUMN price DROP DEFAULT;
+Pour supprimer les valeurs par défaut:  
+ALTER TABLE products ALTER COLUMN price DROP DEFAULT;  
 
-####Changer le type de Data d'une colonne
-ALTER TABLE products ALTER COLUMN price TYPE numeric(10,2);
+####Changer le type de Data d'une colonne  
+ALTER TABLE products ALTER COLUMN price TYPE numeric(10,2);  
 
-####Renommer une colonne
-ALTER TABLE products RENAME COLUMN product_no TO product_number;
+####Renommer une colonne  
+ALTER TABLE products RENAME COLUMN product_no TO product_number;  
 
-####Renommer une Table
-ALTER TABLE products RENAME TO items;
+####Renommer une Table  
+ALTER TABLE products RENAME TO items;  
 
-####Supprimer une Table
+####Supprimer une Table  
 
-DROP TABLE *tablename*
+DROP TABLE *tablename*  
 
 
-###Type de Data
-http://www.postgresql.org/docs/9.4/static/datatype.html
+###Type de Data  
+http://www.postgresql.org/docs/9.4/static/datatype.html  
 
-*Sources: http://www.postgresql.org/docs/9.4/static/index.html*
+*Sources: http://www.postgresql.org/docs/9.4/static/index.html*  
