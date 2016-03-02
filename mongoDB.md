@@ -1,7 +1,7 @@
 #Présentation
  MongoDB est un système moderne de gestion de base de données NoSQL.
- Particularité de MongoDB : 
- il est orienté document
+Particularité de MongoDB : 
+il est orienté document
 
 #Installation
 1. Importer la clé publique utilisée par le système de gestion des paquets:
