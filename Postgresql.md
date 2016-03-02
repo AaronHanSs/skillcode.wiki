@@ -63,60 +63,60 @@ psql  <= pour entrer dans l'invite de commande postgres
 \q <= pour quitter l'invite de commandes
 exit pour revenir sous l'utilisateur principal
 
-###Dans l'invite de commande psql, on peut également créer des rôles en leur spécifiant des attributs/des permissions
-CREATE ROLE name LOGIN;
-CREATE USER name;
-(CREATE USER est équivalent à CREATE ROLE sauf que CREATE USER intègre LOGIN par défaut, alors que CREATE ROLE non.)
+####Dans l'invite de commande psql, on peut également créer des rôles en leur spécifiant des attributs/des permissions  
+CREATE ROLE name LOGIN;  
+CREATE USER name;  
+(CREATE USER est équivalent à CREATE ROLE sauf que CREATE USER intègre LOGIN par défaut, alors que CREATE ROLE non.)  
 
-CREATE ROLE name SUPERUSER;  <= pour créer un super-utilisateur
-CREATE ROLE name CREATEDB;   <= pour lui permettre de créer des DB
-CREATE ROLE name CREATEROLE; <= pour lui permettre de créer d'autres rôles
+CREATE ROLE name SUPERUSER;  <= pour créer un super-utilisateur  
+CREATE ROLE name CREATEDB;   <= pour lui permettre de créer des DB  
+CREATE ROLE name CREATEROLE; <= pour lui permettre de créer d'autres rôles  
 
-Supprimer un rôle:
-DROP ROLE name;
-
-
-
-###Gestion de Database
-#####Créer une Database
-
-Depuis le shell:
-createdb dbname
-createdb -O rolename dbname  Pour créer une DB pour un autre rôle
-Depuis les commandes SQL:
-CREATE DATABASE dbname;
-CREATE DATABASE dbname OWNER rolename;
-
-#####Supprimer une Database
-Depuis le shell:
-
-dropdb dbname
-
-Depuis l'invite de commande SQL:
-
-DROP DATABASE dbname;
-
-#####Lister les Database
-Depuis l'invite de commande SQL:
-
-\l
-
-:q pour sortir
-####Accéder à une Database
-Psql dbname
+Supprimer un rôle:  
+DROP ROLE name;  
 
 
-###Gestion des tables
-####Créer une nouvealle Table
-Examples:
-CREATE TABLE weather (
-    city            varchar(80),
-    temp_lo         int,           -- low temperature
-    temp_hi         int,           -- high temperature
-    prcp            real,          -- precipitation
+
+###Gestion de Database  
+#####Créer une Database  
+
+Depuis le shell:  
+createdb dbname  
+createdb -O rolename dbname  Pour créer une DB pour un autre rôle  
+Depuis les commandes SQL:  
+CREATE DATABASE dbname;  
+CREATE DATABASE dbname OWNER rolename;  
+
+#####Supprimer une Database  
+Depuis le shell:  
+
+dropdb dbname  
+
+Depuis l'invite de commande SQL:  
+
+DROP DATABASE dbname;  
+
+#####Lister les Database  
+Depuis l'invite de commande SQL:  
+
+\l  
+
+:q pour sortir  
+####Accéder à une Database  
+Psql dbname  
+
+
+###Gestion des tables  
+####Créer une nouvealle Table  
+Examples:  
+CREATE TABLE weather (  
+    city            varchar(80),  
+    temp_lo         int,           -- low temperature  
+    temp_hi         int,           -- high temperature  
+    prcp            real,          -- precipitation  
     date            date
 );
-CREATE TABLE cities (
+CREATE TABLE cities (  
     name            varchar(80),
     location        point
 );
