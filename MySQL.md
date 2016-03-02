@@ -91,6 +91,10 @@ Puis ajouter à la fin de la section [mysqld] :
 
 `skip-character-set-client-handshake`
 
+Enfin, relancer MySQL :
+
+`sudo service mysql restart`
+
 
 ***
 
