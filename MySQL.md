@@ -6,18 +6,17 @@
 
 **II - Installation**
 
-_Installer sous Linux_
+**Installer sous Linux**
 
 Dans le terminal, entrer :
 
 `sudo apt-get install mysql-server mysql-client`
 
-(mysql-server = logiciel serveur mySQL
-mysql-client = logiciel permettant de faire des requêtes sur un serveur mySQL)
+_mysql-server_ est le logiciel serveur mySQL et _mysql-client_ est le logiciel permettant de faire des requêtes sur un serveur mySQL
 
 
 
-_Installer sous MAC OS_
+**Installer sous MAC OS**
 
 Se rendre sur le site de MySQL et télécharger [l'archive DMG](http://dev.mysql.com/downloads/mysql/#downloads)
 
