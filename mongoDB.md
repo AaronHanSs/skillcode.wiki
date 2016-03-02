@@ -110,7 +110,6 @@ Création de l'user:
 **pour lister les users d'une bd:**
 
 `use <nomdatabase>`
-
 `db.getUsers()`
 
 
