@@ -36,4 +36,18 @@ if test -f /sys/kernel/mm/transparent_hugepage/defrag; then
    echo never > /sys/kernel/mm/transparent_hugepage/defrag
 fi*
 
+**message d'erreur possible:**
+
+*MongoDB shell version: 3.2.3
+   connecting to: test
+   xXxXxXxXxX warning: Failed to connect to 127.0.0.1:27017, reason: errno:111 Connection refused
+   xXxXxXxXxX Error: couldn't connect to server 127.0.0.1:27017 (127.0.0.1), connection attempt failed at src/mongo/shell/mongo.js:xXx
+   exception: connect failed*
+
+L'erreur est apparue car un processus fantôme était encore actif sur le port 27017, donc impossible de le réutiliser pour lancer un nouveau shell mongo.
+
+**SOLUTION :**
+
+*Reboot l'ordinateur*
+
 #Utilisation
