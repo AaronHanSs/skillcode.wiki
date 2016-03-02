@@ -247,19 +247,19 @@ Le premier paramètre sélectionne les documents, le second contient la valeur a
 
 > `db.<nomdelacollection>.update({name:"Pierre"}, {$unset : {status:1}}, {multi:true})`
 
-**mise à jour des tableaux:**
+**mise à jour des tableaux:**   
 *inserer un tableau dans un document:*   
 > `db.<nomdelacollection>.insert({compteur:100001, tab:['a','b','c']})`   
-*consulter :*
->`db.<nomdelacollection>.find({compteur:100001})`   
-*ajouter un élément au tableau: **$push** *
+*consulter :*   
+> `db.<nomdelacollection>.find({compteur:100001})`   
+*ajouter un élément au tableau:* **$push**   
 >`db.<nomdelacollection>.update({compteur:100001}, {$push : {tab : 'd'}})`   
    $pushAll pour un ajout multiple
-*supprimer un élément du tableau: **$pop** *   
->`db.<nomdecollection>.update({compteur:100001}, {$pop : **{tab:1}**})` # dernier élément   
->`db.<nomdecollection>.update({compteur:100001}, {$pop : **{tab:-1}**})` # premier élément   
-*ajouter sans doublon: **$addToSet** *
->`db.<nomdecollection>.update({compteur:100001}, {$addToSet : {tab : 'b'}})`   
+*supprimer un élément du tableau:* **$pop**     
+> `db.<nomdecollection>.update({compteur:100001}, {$pop : **{tab:1}**})` # dernier élément   
+> `db.<nomdecollection>.update({compteur:100001}, {$pop : **{tab:-1}**})` # premier élément   
+*ajouter sans doublon:* **$addToSet**   
+> `db.<nomdecollection>.update({compteur:100001}, {$addToSet : {tab : 'b'}})`   
   la valeur est ajoutée si elle n'est pas déjà présente dans le tableau.
 
 
