@@ -88,8 +88,8 @@ Pour se connecter avec ce nouvel utilisateur, il faut entrer :
 Puis ajouter à la fin de la section [mysqld] :
 
 `character-set-server=utf8`
-`skip-character-set-client-handshake`
 
+`skip-character-set-client-handshake`
 
 
 ***
