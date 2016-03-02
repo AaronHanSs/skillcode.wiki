@@ -108,21 +108,21 @@ Même procédure:
 ###Gestion des tables  
 ####Créer une nouvelle Table  
 Examples:  
-`CREATE TABLE weather (  
-    city            varchar(80),  
-    temp_lo         int,           -- low temperature  
-    temp_hi         int,           -- high temperature  
-    prcp            real,          -- precipitation  
-    date            date
-);`
-`CREATE TABLE cities (  
-    name            varchar(80),  
-    location        point  
-);`
+`CREATE TABLE weather (`  
+    `city            varchar(80),`  
+    `temp_lo         int,           -- low temperature`  
+    `temp_hi         int,           -- high temperature`  
+    `prcp            real,          -- precipitation`  
+    `date            date`
+`);`
+`CREATE TABLE cities (`  
+    `name            varchar(80),`  
+    `location        point`  
+`);`
 ####Updates  
-`UPDATE weather  
-    SET temp_hi = temp_hi - 2,  temp_lo = temp_lo – 2  
-    WHERE date > '1994-11-28';`  
+`UPDATE weather`  
+    `SET temp_hi = temp_hi - 2,  temp_lo = temp_lo – 2`  
+    `WHERE date > '1994-11-28';`  
 ####Suppression de données  
 
 `DELETE FROM weather WHERE city = 'Hayward';` <= supprimera toutes les valeurs de la ligne  
