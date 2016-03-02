@@ -158,7 +158,7 @@ ex. de syntaxe avec insertion de tableau : `({name: "Johansson", prenom: "Scarle
 
 #Les opérations CRUD 
 
-*Insérer un document dans une collection:*
+###Insérer un document dans une collection:
 
 >`db.<nomdelacollection>.insertOne(`  
 >  `{`   
@@ -179,10 +179,10 @@ ex. de syntaxe avec insertion de tableau : `({name: "Johansson", prenom: "Scarle
 **Insérer un document ou un tableau contenant plusieurs documents :**
 
 > `db.<nomdelacollection>.insert(`
->      `{`
+>      `{`   
 >         `name: "Pierre",`
->         `age: 20,`
->         `status: "etudiant"`
+>         `age: 20,
+>         `status: "etudiant"`   
 >      `})`
  
 **Insérer un document contenant un array :**
@@ -196,7 +196,7 @@ ex. de syntaxe avec insertion de tableau : `({name: "Johansson", prenom: "Scarle
 > `})`
 
 
-*Rechercher une donnée:*
+###Rechercher une donnée:
 
 **rechercher tous les documents d'une collection:**
 
@@ -228,7 +228,7 @@ la methode find() accepte un second paramètre qui filtre les résultats affich�
 > `db.produits.find({mill : {$in: [500, 600, 700]}}).sort({mill:1})`      # mill:-1 tri desc
 
 
-**Update d'un document :**
+###Update d'un document :
 
 `db.<nomdelacollection>.updateOne()`     update un document unique,
 `db.<nomdelacollection>.update()` 	
@@ -243,7 +243,9 @@ Le premier paramètre sélectionne les documents à mettre à jour, le second co
 
 **Suppression d'une propriété :**
 
-db.<nomdelacollection>.update({name:"Pierre"} , {$unset : {status:1}}, {multi:true})
-Ici nous indiquons que nous voulons supprimer la propriété status.
+$unset permet de supprimer une propriété :
+
+> `db.<nomdelacollection>.update({name:"Pierre"} , {$unset : {status:1}}, {multi:true})`
+
 
 
