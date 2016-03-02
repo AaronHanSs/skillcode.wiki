@@ -71,7 +71,15 @@ Ou, pour ne pas taper son mot de passe en clair :
 
 Se connecter en root n'étant pas très sécurisé, il vaut mieux créer un nouvel utilisateur :
 
-`GRANT ALL PRIVILEGES ON elevage.* TO 'nom_utilisateur'@'localhost' IDENTIFIED BY 'mot_de_passe';`
+`CREATE USER 'nom_utilisateur'@'localhost' IDENTIFIED BY 'motdepasse`
+
+Puis on accorde les permissions à ce nouvel utilisateur :
+
+`GRANT ALL PRIVILEGES ON * . * TO 'nom_utilisateur'@'localhost';`
+
+Enfin :
+
+`FLUSH PRIVILEGES;`
 
 Pour se connecter avec ce nouvel utilisateur, il faut entrer :
 
