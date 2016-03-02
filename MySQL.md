@@ -83,7 +83,7 @@ Enfin :
 
 Pour se connecter avec ce nouvel utilisateur, il faut entrer :
 
-`mysql -u nom-utilisateur -p`
+`mysql -u nom_utilisateur -p`
 
 * A chaque connexion, il faut préciser l'encodage :
 
