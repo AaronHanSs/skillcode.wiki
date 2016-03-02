@@ -112,4 +112,11 @@ Création de l'user:
 `use <nomdatabase>` puis `db.getUsers()`
 
 
+**Création d'une bd:**
 
+`use <nomdatabase>`
+
+**Suppression d'une bd:**
+
+`use <nomdatabase>`
+`db.runCommand( { dropDatabase: 1 } )` ou `db.dropDatabase()`
