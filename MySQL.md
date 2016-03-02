@@ -15,6 +15,36 @@ Dans le terminal, entrer :
 (mysql-server = logiciel serveur mySQL
 mysql-client = logiciel permettant de faire des requêtes sur un serveur mySQL)
 
+
+
+_Installer sous MAC OS_
+
+Se rendre sur le site de MySQL et télécharger [l'archive DMG](http://dev.mysql.com/downloads/mysql/#downloads)
+
+Ouvrir le fichier "mysql-5.7.11-osx10.6-x86_64.pkg", qui permettra d'installer MySQL, suivre les instructions.
+
+Dans son terminal :
+
+`cd /usr/local/mysql`
+`sudo ./bin/mysqld_safe`
+
+Entrer son mot de passe, taper CTRL + Z, puis dans la console :
+
+`bg`
+
+Taper CTRL + D, puis quitter le terminal.
+
+Pour définir son mot de passe : 
+
+`/usr/local/mysql/bin/mysqladmin -u root password motdepasse`
+
+Pour accéder au logiciel depuis le terminal, taper :
+
+`echo 'export PATH=/usr/local/mysql/bin:$PATH' >> ~/.profile`
+
+Redémarrer le terminal pour que les changements soient pris en compte. 
+
+
 Se connecter au client mysql
 
 `mysql`
@@ -50,6 +80,8 @@ Pour se connecter avec ce nouvel utilisateur, il faut entrer :
 A chaque connexion, il faut préciser l'encodage :
 
 `SET NAMES 'utf8';`
+
+
 
 
 ***
