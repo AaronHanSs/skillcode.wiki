@@ -81,6 +81,10 @@ Pour se connecter avec ce nouvel utilisateur, il faut entrer :
 
 `SET NAMES 'utf8';`
 
+* On peut également le paramétrer par défaut :
+
+` --default-character-set 'utf8'`
+
 
 
 ***
