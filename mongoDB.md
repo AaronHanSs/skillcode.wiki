@@ -34,7 +34,7 @@ Particularités de MongoDB :
 
 **résolution :**
 
-*sudo nano /etc/init/mongod.conf*
+`sudo nano /etc/init/mongod.conf`
 
 entre 
 `chown $DEAMONUSER /var/run/mongodb.pid`
@@ -62,7 +62,7 @@ L'erreur est apparue car un processus fantôme était encore actif sur le port 2
 
 **résolution :**
 
-*Reboot l'ordinateur*
+*Reboot l'ordinateur* : `sudo reboot`
 
 #Utilisation
 **Pour start MongoDB dans un terminal:**
