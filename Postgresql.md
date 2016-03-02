@@ -28,13 +28,13 @@ A l'écriture de ce wiki, la version stable la plus récente est la 9.5
 
 ##Install and configuration  
 
-- sudo apt-get update  
+- `sudo apt-get update`  
 
-- sudo apt-get install postgresql  
+- `sudo apt-get install postgresql`  
 
-- sudo apt-get install postgresql postgresql-contrib  *<=  installe des fonctionnalités et utilitaires supplémentaires*  
+- `sudo apt-get install postgresql postgresql-contrib`  *<=  installe des fonctionnalités et utilitaires supplémentaires*  
 
-- sudo apt-get install postgresql-(version)  *<= pour choisir sa version*  
+- `sudo apt-get install postgresql-(version)` *<= pour choisir sa version*  
 
 ###Connexion / Création & suppression de Rôle  
 Le rôle par défaut est “postgres”  
@@ -165,7 +165,7 @@ Si il manque des valeurs pour certaines colonnes, il est possible de les omettre
 `INSERT INTO products VALUES (1, 'Cheese');  
 `
 Il est possible d'insérer de multiples lignes en une seule commande :  
-`INSERT INTO products (product_no, name, price) VALUES`
+`INSERT INTO products (product_no, name, price) VALUES`  
     `(1, 'Cheese', 9.99),`  
     `(2, 'Bread', 1.99),`  
     `(3, 'Milk', 2.99);`  
