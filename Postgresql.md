@@ -107,16 +107,16 @@ Même procédure:
 
 ###Gestion des tables  
 ####Créer une nouvelle Table  
-Examples:  
+Exemples:  
 `CREATE TABLE weather (`  
     `city            varchar(80),`  
     `temp_lo         int,           -- low temperature`  
     `temp_hi         int,           -- high temperature`  
     `prcp            real,          -- precipitation`  
     `date            date`
-`);`
+`);`   
 `CREATE TABLE cities (`  
-    `name            varchar(80),`  
+    `name            varchar(80),`   
     `location        point`  
 `);`
 ####Updates  
