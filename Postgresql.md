@@ -114,7 +114,8 @@ Exemples:
     `temp_hi         int,           -- high temperature`  
     `prcp            real,          -- precipitation`  
     `date            date`
-`);`   
+`);`  
+   
 `CREATE TABLE cities (`  
     `name            varchar(80),`   
     `location        point`  
