@@ -88,5 +88,28 @@ Création userAdmin : `db.createUser(
    }
  )`
 
+*Création de l'user d'une db*
+
+Création ou entrée dans la db : 
+`use <nomdatabase>`
+
+Création de l'user:
+`db.createUser(
+     {
+       user: "<nameUser>",
+       pwd: "<password>",
+       roles: [
+          { role: "read", db: "<collection name>" },
+          { role: "read", db: "<collection name>" },
+          { role: "read", db: "<collection name>" },
+          { role: "readWrite", db: "<collection name>" }
+       ]
+     }
+ )`
+
+*pour lister les users d'une bd:*
+use <nomdatabase>
+db.getUsers()
+
 
 
