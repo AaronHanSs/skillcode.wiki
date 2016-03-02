@@ -221,7 +221,7 @@ on peut ajouter des critères de recherches:
 ***Filtrer les résultats***
 la methode find() accepte un second paramètre qui filtre les résultats affichés:
 
-  > `db.produits.find({dixmill: 525} , **{compteur:1}**)`   # affiche compteur et l'id   
+  > `db.produits.find({dixmill: 525} , {compteur:1})`   # affiche compteur et l'id   
   > `db.produits.find({dixmill: 525} , {_id:0, compteur:1})`  # _id:0 ne pas afficher l'id   
 
 ***Trier les résultats:***
@@ -230,7 +230,7 @@ la methode find() accepte un second paramètre qui filtre les résultats affich�
 
 ###Update d'un document :
 
-> `db.<nomdelacollection>.updateOne()`    # update unique,
+> `db.<nomdelacollection>.updateOne()`    # update unique,   
 > `db.<nomdelacollection>.update()` 	
  
    par défaut, le premier élément trouvé est mis à jour,
@@ -249,19 +249,21 @@ Le premier paramètre sélectionne les documents, le second contient la valeur a
 
 **mise à jour des tableaux:**  
  
-**inserer un tableau dans un document:**   
+- inserer un tableau dans un document:   
 > `db.<nomdelacollection>.insert({compteur:100001, tab:['a','b','c']})`   
 
-**consulter :**   
+- consulter :   
 > `db.<nomdelacollection>.find({compteur:100001})`   
 
-*ajouter un élément au tableau:* **$push**   
+- ajouter un élément au tableau: **$push**   
 >`db.<nomdelacollection>.update({compteur:100001}, {$push : {tab : 'd'}})`   
-   $pushAll pour un ajout multiple
-*supprimer un élément du tableau:* **$pop**     
-> `db.<nomdecollection>.update({compteur:100001}, {$pop : **{tab:1}**})` # dernier élément   
-> `db.<nomdecollection>.update({compteur:100001}, {$pop : **{tab:-1}**})` # premier élément   
-*ajouter sans doublon:* **$addToSet**   
+   $pushAll pour un ajout multiple   
+
+- supprimer un élément du tableau: **$pop**     
+> `db.<nomdecollection>.update({compteur:100001}, {$pop : {tab:1} })` # dernier élément   
+> `db.<nomdecollection>.update({compteur:100001}, {$pop : {tab:-1} })` # premier élément   
+
+- ajouter sans doublon: **$addToSet**   
 > `db.<nomdecollection>.update({compteur:100001}, {$addToSet : {tab : 'b'}})`   
   la valeur est ajoutée si elle n'est pas déjà présente dans le tableau.
 
