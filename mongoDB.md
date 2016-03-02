@@ -55,7 +55,7 @@ L'erreur est apparue car un processus fantôme était encore actif sur le port 2
 
 `sudo service mongod start`
 
-puis taper `mongo`
+`puis taper mongo`
 
 2. Pour stop MongoDB:
 
