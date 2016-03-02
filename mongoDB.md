@@ -247,11 +247,14 @@ Le premier paramètre sélectionne les documents, le second contient la valeur a
 
 > `db.<nomdelacollection>.update({name:"Pierre"}, {$unset : {status:1}}, {multi:true})`
 
-**mise à jour des tableaux:**   
-*inserer un tableau dans un document:*   
+**mise à jour des tableaux:**  
+ 
+**inserer un tableau dans un document:**   
 > `db.<nomdelacollection>.insert({compteur:100001, tab:['a','b','c']})`   
-*consulter :*   
+
+**consulter :**   
 > `db.<nomdelacollection>.find({compteur:100001})`   
+
 *ajouter un élément au tableau:* **$push**   
 >`db.<nomdelacollection>.update({compteur:100001}, {$push : {tab : 'd'}})`   
    $pushAll pour un ajout multiple
