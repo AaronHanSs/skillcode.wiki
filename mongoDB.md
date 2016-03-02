@@ -169,23 +169,21 @@ ex. de syntaxe avec insertion de tableau : `({name: "Johansson", prenom: "Scarle
 
 **Insérer plusieurs documents :**
 
-`    db.<nomdelacollection>.insertMany(`   
-   `    [`   
-      `    { name: "Pierre", age: 20, status: "etudiant" },`   
-      `    { name: "Romain", age: 40, status: "salarié" },`   
-      `    { name: "David", age: 65, status: "retraité" }`   
-   `]`   
-`)`   
+> `    db.<nomdelacollection>.insertMany(`   
+>  ___    [`   
+>       `    { name: "Pierre", age: 20, status: "etudiant" },`   
+>       `    { name: "Romain", age: 40, status: "salarié" },`   
+>       `    { name: "David", age: 65, status: "retraité" }`   
+>    `])`   
 
 **Insérer un document ou un tableau contenant plusieurs documents :**
 
-`db.<nomdelacollection>.insert(`
-     `{`
-        `name: "Pierre",`
-        `age: 20,`
-        `status: "etudiant"`
-     `}`
-`)`
+> `db.<nomdelacollection>.insert(`
+>      `{`
+>         `name: "Pierre",`
+>         `age: 20,`
+>         `status: "etudiant"`
+>      `})`
  
 **Insérer un document contenant un array :**
 
