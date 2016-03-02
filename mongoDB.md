@@ -75,5 +75,17 @@ puis taper `mongo`
 **Pour restart MongoDB:**
 `sudo service mongod restart`
 
-1. Création user admin dans mongo:
+#Création user admin dans mongo:
+
+`use admin`
+
+`db.createUser(
+   {
+     user: "<myUserAdmin>",
+    pwd: "<password>",
+     roles: [ { role: "userAdminAnyDatabase", db: "admin" } ]
+   }
+ )`
+
+
 
