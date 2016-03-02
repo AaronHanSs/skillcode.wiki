@@ -28,7 +28,9 @@ A l'écriture de ce wiki, la version stable la plus récente est la 9.5
 ##Install and configuration
 
 sudo apt-get update
+
 sudo apt-get install postgresql
+
 *sudo apt-get install postgresql postgresql-contrib  <=  installe des fonctionnalités et utilitaires supplémentaires*
 *sudo apt-get install postgresql-(version)  <= pour choisir sa version*
 
