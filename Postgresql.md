@@ -165,11 +165,11 @@ Si il manque des valeurs pour certaines colonnes, il est possible de les omettre
 `INSERT INTO products VALUES (1, 'Cheese');  
 `
 Il est possible d'insérer de multiples lignes en une seule commande :  
-`INSERT INTO products (product_no, name, price) VALUES  
-    (1, 'Cheese', 9.99),  
-    (2, 'Bread', 1.99),  
-    (3, 'Milk', 2.99);  
-`
+`INSERT INTO products (product_no, name, price) VALUES`
+    `(1, 'Cheese', 9.99),`  
+    `(2, 'Bread', 1.99),`  
+    `(3, 'Milk', 2.99);`  
+
 
 ####Type de Data  
 http://www.postgresql.org/docs/9.4/static/datatype.html  
