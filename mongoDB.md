@@ -51,3 +51,17 @@ L'erreur est apparue car un processus fantôme était encore actif sur le port 2
 *Reboot l'ordinateur*
 
 #Utilisation
+
+1. Pour start MongoDB dans un terminal:
+
+`sudo service mongod start`
+
+puis taper `mongo`
+
+2. Pour stop MongoDB:
+
+`sudo service mongod stop`
+
+3. Pour restart MongoDB:
+
+`sudo service mongod restart`
