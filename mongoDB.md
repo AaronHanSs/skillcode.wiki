@@ -29,8 +29,8 @@ Particularités de MongoDB :
 
 **message d'erreur:**
 
-*2015-03-06T21:01:15.526-0800 I CONTROL  [initandlisten] ** WARNING: /sys/kernel/mm/transparent_hugepage/defrag is 'always'.
-2015-03-06T21:01:15.526-0800 I CONTROL  [initandlisten] **        We suggest setting it to 'never'*
+`2015-03-06T21:01:15.526-0800 I CONTROL  [initandlisten] ** WARNING: /sys/kernel/mm/transparent_hugepage/defrag is 'always'.
+2015-03-06T21:01:15.526-0800 I CONTROL  [initandlisten] **        We suggest setting it to 'never'`
 
 **résolution :**
 
@@ -52,11 +52,11 @@ fi`
 
 **message d'erreur:**
 
-*MongoDB shell version: 3.2.3
+`MongoDB shell version: 3.2.3
    connecting to: test
    xXxXxXxXxX warning: Failed to connect to 127.0.0.1:27017, reason: errno:111 Connection refused
    xXxXxXxXxX Error: couldn't connect to server 127.0.0.1:27017 (127.0.0.1), connection attempt failed at src/mongo/shell/mongo.js:xXx
-   exception: connect failed*
+   exception: connect failed`
 
 L'erreur est apparue car un processus fantôme était encore actif sur le port 27017, donc impossible de le réutiliser pour lancer un nouveau shell mongo.
 
