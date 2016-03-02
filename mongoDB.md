@@ -272,14 +272,14 @@ Le premier paramètre sélectionne les documents, le second contient la valeur a
 
 **retirer tous les documents d'une collection:**
 
->`db.<nomdecollection>.remove()
+>`db.<nomdecollection>.remove()`
 
 **retirer tous les documents sous condition:**
 
->`db.<nomdecollection>.remove( {compteur:301} )
+>`db.<nomdecollection>.remove( {compteur:301} )`
 tous les documents repondants au critère sont supprimés,
 
->`db.<nomdecollection>.remove( {compteur:301}, 1 )
+>`db.<nomdecollection>.remove( {compteur:301}, 1 )`
 un seul document est supprimé.
 
 
