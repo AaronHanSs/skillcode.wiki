@@ -158,7 +158,7 @@ ex. de syntaxe avec insertion de tableau : `({name: "Johansson", prenom: "Scarle
 
 #Les opérations CRUD 
 
-**Insérer un document dans une collection:**
+*Insérer un document dans une collection:*
 
 >`db.<nomdelacollection>.insertOne(`  
 >  `{`   
@@ -196,9 +196,9 @@ ex. de syntaxe avec insertion de tableau : `({name: "Johansson", prenom: "Scarle
 > `})`
 
 
-**Rechercher une donnée:**
+*Rechercher une donnée:*
 
-rechercher tous les documents d'une collection:
+**rechercher tous les documents d'une collection:**
 
 >` db.produits.find()`
 
@@ -208,34 +208,40 @@ Les opérateurs de recherche:
 
 on peut ajouter des critères de recherches: 
  
-   > $gt (plus grand), $lt (plus petit), $gte (plus grand ou égal), $lte
+   * $gt (plus grand), $lt (plus petit), $gte (plus grand ou égal), $lte
 
-   > $or, $and
+   * $or, $and
 
-   > $in, $all, $exist, $type, $regex
+   * $in, $all, $exist, $type, $regex
 
-   ex: `> db.produits.find({mill: {$gte:525 }, cent:{$lt:90}})   `
-         `db.inventory.find( { type: { $in: [ 'food', 'snacks' ] } } )`
+   ex: >` db.produits.find({mill: {$gte:525 }, cent:{$lt:90}})   `
+       >  `db.inventory.find( { type: { $in: [ 'food', 'snacks' ] } } )`
 
 
-**Filtrer les résultats**
-la methode find accepte un second paramètre qui filtre les résultas affichés:
+***Filtrer les résultats***
+la methode find() accepte un second paramètre qui filtre les résultats affichés:
 
-  > `db.produits.find({dixmill: 525} , **{compteur:1}**)`   # on affiche la col compteur et le champ id
-  > `db.produits.find({dixmill: 525} , {_id:0, compteur:1})`  # _id:0 pour ne pas afficher l'id
+  > `db.produits.find({dixmill: 525} , **{compteur:1}**)`   # affiche compteur et l'id   
+  > `db.produits.find({dixmill: 525} , {_id:0, compteur:1})`  # _id:0 ne pas afficher l'id   
+
+***Trier les résultats:***
+> `db.produits.find({mill : {$in: [500, 600, 700]}}).sort({mill:1})`      # mill:-1 tri desc
 
 
 **Update d'un document :**
 
-`db.<nomdelacollection>.updateOne()`     update un seul document.
-`db.<nomdelacollection>.update()` 	 update plusieurs documents d'un coup grâce à la méthode {multi:true}) comme ceci :
+`db.<nomdelacollection>.updateOne()`     update un document unique,
+`db.<nomdelacollection>.update()` 	
+ 
+   par défaut, le premier élément trouvé est mis à jour,
+   utiliser {multi:true} pour tout modifier:
 
 `db.<nomdelacollection>.update({status:"etudiant"} , {$set : {status:"salarié"}}, {multi:true})`
 
-Comme pour la méthode find(), le premier paramètre sert de critère de recherche pour les documents à mettre à jour, le second va servir à définir la mise à jour voulue.
+Le premier paramètre sélectionne les documents à mettre à jour, le second contient la valeur a insérer.
 
 
-Suppression d'une propriété :
+**Suppression d'une propriété :**
 
 db.<nomdelacollection>.update({name:"Pierre"} , {$unset : {status:1}}, {multi:true})
 Ici nous indiquons que nous voulons supprimer la propriété status.
