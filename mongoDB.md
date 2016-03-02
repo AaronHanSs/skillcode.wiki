@@ -36,12 +36,15 @@ Particularités de MongoDB :
 
 *sudo nano /etc/init/mongod.conf*
 
-*entre 
-chown $DEAMONUSER /var/run/mongodb.pid
-et
-end script*
+entre 
 
-**copier**
+*chown $DEAMONUSER /var/run/mongodb.pid*
+
+et
+
+*end script*
+
+*copier :*
 
 *if test -f /sys/kernel/mm/transparent_hugepage/enabled; then
    echo never > /sys/kernel/mm/transparent_hugepage/enabled
