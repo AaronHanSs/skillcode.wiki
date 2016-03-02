@@ -55,9 +55,9 @@ Ssh example@vps233000.ovh.net <= pour se connecter au serveur
 Même procédure:
 Pour se connecter sous ce rôle:
 sudo -i -u postgres 
-	Une fois connecté, pour créer un nouveau rôle:
+	Une fois connecté, pour créer un nouveau rôle:  
 createuser –interactive (choix du nom, superuser ou non, créateur de DB ou non, créateur de nouveaux rôles ou non)
-	Pour afficher tous les rôles:
+	Pour afficher tous les rôles:  
 psql  <= pour entrer dans l'invite de commande postgres
 \du 
 \q <= pour quitter l'invite de commandes
