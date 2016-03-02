@@ -32,6 +32,7 @@ sudo apt-get update
 sudo apt-get install postgresql
 
 sudo apt-get install postgresql postgresql-contrib  *<=  installe des fonctionnalités et utilitaires supplémentaires*
+
 sudo apt-get install postgresql-(version)  *<= pour choisir sa version*
 
 ##Connexion / Création & suppression de Rôle
