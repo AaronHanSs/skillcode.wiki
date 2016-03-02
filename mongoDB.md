@@ -107,16 +107,16 @@ Création de l'user:
      }
  )`
 
-**Pour lister les users d'une bd:**
+**Pour lister les users d'une db:**
 
 `use <nomdatabase>` puis `db.getUsers()`
 
 
-**Création d'une bd:**
+**Création d'une db:**
 
 `use <nomdatabase>`
 
-**Suppression d'une bd:**
+**Suppression d'une db:**
 
 `use <nomdatabase>`
 
