@@ -230,22 +230,51 @@ la methode find() accepte un second paramètre qui filtre les résultats affich�
 
 ###Update d'un document :
 
-`db.<nomdelacollection>.updateOne()`     update un document unique,
-`db.<nomdelacollection>.update()` 	
+> `db.<nomdelacollection>.updateOne()`    # update unique,
+> `db.<nomdelacollection>.update()` 	
  
    par défaut, le premier élément trouvé est mis à jour,
    utiliser {multi:true} pour tout modifier:
 
-`db.<nomdelacollection>.update({status:"etudiant"} , {$set : {status:"salarié"}}, {multi:true})`
+>`db.<nomdelacollection>.update({status:"etudiant"}, {$set : {status:"salarié"}}, {multi:true})`
 
-Le premier paramètre sélectionne les documents à mettre à jour, le second contient la valeur a insérer.
+Le premier paramètre sélectionne les documents, le second contient la valeur a insérer.
 
 
 **Suppression d'une propriété :**
 
-$unset permet de supprimer une propriété :
+*$unset permet de supprimer une propriété :*
 
-> `db.<nomdelacollection>.update({name:"Pierre"} , {$unset : {status:1}}, {multi:true})`
+> `db.<nomdelacollection>.update({name:"Pierre"}, {$unset : {status:1}}, {multi:true})`
 
+**mise à jour ded tableaux:**
+*inserer un tableau dans un document:*
+> `db.<nomdelacollection>.insert({compteur:100001, tab:['a','b','c']})`
+*consulter :*
+>`db.<nomdelacollection>.find({compteur:100001})`
+*ajouter un élément au tableau: $push*
+>`db.<nomdelacollection>.update({compteur:100001}, {$push : {tab : 'd'}})`  
+#$pushAll pour un ajout multiple
+*supprimer un élémnt du tableau: $pop*
+>`db.<nomdecollection>.update({compteur:100001}, {$pop : **{tab:1}**})` # dernier élément
+>`db.<nomdecollection>.update({compteur:100001}, {$pop : **{tab:-1}**})` # premier élément
+*ajouter sans doublon: $addToSet*
+>`db.<nomdecollection>.update({compteur:100001}, {$addToSet : {tab : 'b'}})`
+# la valeur est ajoutée si elle n'est pas déjà présente dans le tableau.
+
+
+###Supprimer un document
+
+**retirer tous les documents d'une collection:**
+
+>`db.<nomdecollection>.remove()
+
+**retirer tous les documents sous condition:**
+
+>`db.<nomdecollection>.remove( {compteur:301} )
+tous les documents repondants au critère sont supprimés,
+
+>`db.<nomdecollection>.remove( {compteur:301}, 1 )
+un seul document est supprimé.
 
 
