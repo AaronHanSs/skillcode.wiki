@@ -107,7 +107,7 @@ Création de l'user:
      }
  )`
 
-**Pour lister les users d'une db:**
+**Lister les users d'une db:**
 
 `use <nomdatabase>` puis `db.getUsers()`
 
@@ -132,6 +132,31 @@ Création de l'user:
 ex. de syntaxe d'infos du document : `({name: "Johansson", prenom: "Scarlett"})` 
 
 ex. de syntaxe avec insertion de tableau : `({name: "Johansson", prenom: "Scarlett", "couleurs_preferees: ["vert", "gris", "rose"]})`
+
+**Lister les collections d'une db:**
+
+`use <nomdatabase>`
+
+`db.getCollectionNames()`
+
+**Lister les documents d'une collection d'une db:**
+
+`use <nomdatabase>`
+
+`db.<nomdelacollection>.find()`
+
+**Suppression de collection (et de ses documents associés):**
+
+`db.<nomdelacollection>.drop()`
+
+**Suppression de document:**
+
+`db.<nomdelacollection>.remove({name:"Johansson"})`
+
+**Vérifier qu'il est bien supprimé:**
+
+`db.<nomedelacollection>.find()`
+
 
 
 
