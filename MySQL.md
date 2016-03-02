@@ -25,6 +25,7 @@ Ouvrir le fichier "mysql-5.7.11-osx10.6-x86_64.pkg", qui permettra d'installer M
 Dans son terminal :
 
 `cd /usr/local/mysql`
+
 `sudo ./bin/mysqld_safe`
 
 Entrer son mot de passe, taper CTRL + Z, puis dans la console :
