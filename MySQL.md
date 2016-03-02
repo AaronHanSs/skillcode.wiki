@@ -81,9 +81,14 @@ Pour se connecter avec ce nouvel utilisateur, il faut entrer :
 
 `SET NAMES 'utf8';`
 
-* On peut également le paramétrer par défaut :
+* On peut également le paramétrer par défaut. Aller dans le fichier suivant :
 
-` --default-character-set 'utf8'`
+`/etc/mysql/my.cnf`
+
+Puis ajouter à la fin de la section [mysqld] :
+
+`character-set-server=utf8`
+`skip-character-set-client-handshake`
 
 
 
