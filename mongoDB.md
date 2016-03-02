@@ -1,14 +1,23 @@
 #Présentation
- MongoDB est un système moderne de gestion de base de données NoSQL.
-Particularité de MongoDB : 
-il est orienté document
+
+MongoDB est un système moderne de gestion de base de données NoSQL, en open source (licence GNU Affero).
+
+Particularités de MongoDB :
+ 
+1. moteur NoSQL : il gère différemment les données, il n'y a pas de relation entre elles, à l'instar de MySQL. Les données sont indépendantes.
+
+2. moteur orienté document : la manipulation se fait directement sur les documents.
+
+3. moteur élastique : conçut pour fonctionner sur le cloud, il a de large capacité et est élastique (ajout/suppression de machines aisément selon les capacités nécessaires).
+
+Les documents sont crées en format JSON (JavaScript Object Notation) qui ont une structure spécifique des données.
 
 #Installation
 1. Importer la clé publique utilisée par le système de gestion des paquets:
 `sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv EA312927`
 
 2. Créer un fichier list pour MongoDB (version 3.2.3): 
-`cho "deb http://repo.mongodb.org/apt/ubuntu trusty/mongodb-org/3.2 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.2.list`
+`echo "deb http://repo.mongodb.org/apt/ubuntu trusty/mongodb-org/3.2 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.2.list`
 
 3. Télécharger les mises à jour :
 `sudo apt-get update`
