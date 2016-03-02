@@ -88,10 +88,11 @@ Création userAdmin : `db.createUser(
    }
  )`
 
-**Création de l'user d'une db**
+**Création ou sélection d'une db :**
 
-Création ou entrée dans la db : 
 `use <nomdatabase>`
+
+**Création de l'user d'une db**
 
 Création de l'user:
 `db.createUser(
@@ -111,10 +112,6 @@ Création de l'user:
 
 `use <nomdatabase>` puis `db.getUsers()`
 
-
-**Création d'une db:**
-
-`use <nomdatabase>`
 
 **Suppression d'une db:**
 
@@ -158,5 +155,78 @@ ex. de syntaxe avec insertion de tableau : `({name: "Johansson", prenom: "Scarle
 `db.<nomedelacollection>.find()`
 
 
+
+#Les opérations CRUD 
+
+**Insérer un document dans une collection:**
+
+`db.<nomdelacollection>.insertOne(`
+   {
+      name: "Pierre",
+      age: 20,
+      status: "etudiant"
+   }
+)`
+
+**Insérer plusieurs documents :**
+
+`db.<nomdelacollection>.insertMany(`
+   [
+      { name: "Pierre", age: 20, status: "etudiant" },
+      { name: "Romain", age: 40, status: "salarié" },
+      { name: "David", age: 65, status: "retraité" }
+   ]
+)
+
+**Insérer un document ou un tableau contenant plusieurs documents :**
+
+`db.<nomdelacollection>.insert(`
+`   {`
+`      name: "Pierre",`
+`      age: 20,`
+`      status: "etudiant"`
+`   }`
+`)`
+ 
+**Insérer un document contenant un array :**
+
+`db.<nomdelacollection>.insert (`
+`{"acteur": { "nom": "Phoenix", "prenom" : "Joaquim" }, `
+
+ ` "roles" : [ `
+
+ `            {"personnage" : "Theodore", "film" : "her"}, `
+
+ `            {"personnage" : "Leonard Kraditor","film" : "Two Lovers "} `
+
+ `           ] `
+
+`}`
+`)`
+
+
+**Rechercher une donnée:**
+
+rechercher tous les éléments d'une collection:
+
+db.produits.find()
+
+
+
+
+**Update d'un document :**
+
+`db.<nomdelacollection>.updateOne()`     update un seul document.
+`db.<nomdelacollection>.update()` 	 update plusieurs documents d'un coup grâce à la méthode {multi:true}) comme ceci :
+
+`db.<nomdelacollection>.update({status:"etudiant"} , {$set : {status:"salarié"}}, {multi:true})`
+
+Comme pour la méthode find(), le premier paramètre sert de critère de recherche pour les documents à mettre à jour, le second va servir à définir la mise à jour voulue.
+
+
+Suppression d'une propriété :
+
+db.<nomdelacollection>.update({name:"Pierre"} , {$unset : {status:1}}, {multi:true})
+Ici nous indiquons que nous voulons supprimer la propriété status.
 
 
