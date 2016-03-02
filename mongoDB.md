@@ -8,7 +8,7 @@ Particularités de MongoDB :
 
 * moteur orienté document : la manipulation se fait directement sur les documents.
 
-* moteur élastique : conçut pour fonctionner sur le cloud, il a de large capacité et est élastique (ajout/suppression de machines aisément selon les capacités nécessaires).
+* moteur élastique : conçut pour fonctionner sur le cloud, il a de large capacités et est élastique (ajout/suppression de machines aisément selon les capacités nécessaires).
 
 * les documents sont crées en format JSON (JavaScript Object Notation) qui ont une structure spécifique des données.
 
@@ -58,7 +58,7 @@ fi`
    xXxXxXxXxX Error: couldn't connect to server 127.0.0.1:27017 (127.0.0.1), connection attempt failed at src/mongo/shell/mongo.js:xXx
    exception: connect failed`
 
-L'erreur est apparue car un processus fantôme était encore actif sur le port 27017, donc impossible de le réutiliser pour lancer un nouveau shell mongo.
+L'erreur est apparue car un processus fantôme était utilisait le port 27017, donc impossible de le réutiliser pour lancer un nouveau shell mongo. Exécuter la commande shell : `netstat -na | grep 27017` 
 
 **résolution :**
 
