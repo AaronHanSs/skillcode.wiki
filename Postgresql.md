@@ -42,12 +42,12 @@ Le rôle par défaut est “postgres”
 sudo -i -u postgres 
 	Une fois connecté, pour créer un nouveau rôle:
 
-createuser –interactive (choix du nom, superuser ou non, créateur de DB ou non, créateur de nouveaux rôles ou non)
+createuser –interactive (choix du nom, superuser ou non, créateur de DB ou non, créateur de nouveaux rôles ou non)  
 	Pour afficher tous les rôles:
 
 psql  <= pour entrer dans l'invite de commande postgres
 \du 
-\q <= pour quitter l'invite de commandes
+\q <= pour quitter l'invite de commandes  
 exit pour revenir sous l'utilisateur principal
 
 ####Sur serveur:
