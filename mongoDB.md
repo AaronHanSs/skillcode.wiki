@@ -170,7 +170,7 @@ ex. de syntaxe avec insertion de tableau : `({name: "Johansson", prenom: "Scarle
 **Insérer plusieurs documents :**
 
 > `    db.<nomdelacollection>.insertMany(`   
->  ___    [`   
+> `    [`   
 >       `    { name: "Pierre", age: 20, status: "etudiant" },`   
 >       `    { name: "Romain", age: 40, status: "salarié" },`   
 >       `    { name: "David", age: 65, status: "retraité" }`   
@@ -187,28 +187,42 @@ ex. de syntaxe avec insertion de tableau : `({name: "Johansson", prenom: "Scarle
  
 **Insérer un document contenant un array :**
 
-`db.<nomdelacollection>.insert (`
-`{"acteur": { "nom": "Phoenix", "prenom" : "Joaquim" }, `
-
- ` "roles" : [ `
-
- `            {"personnage" : "Theodore", "film" : "her"}, `
-
- `            {"personnage" : "Leonard Kraditor","film" : "Two Lovers "} `
-
- `           ] `
-
-`}`
-`)`
+> `db.<nomdelacollection>.insert (`   
+> `{acteur: { "nom": "Phoenix", "prenom" : "Joaquim" }, `   
+>  `  roles: [ `   
+>  `            {"personnage": "Theodore", "film" : "her"}, `   
+>  `            {"personnage": "Leonard Kraditor","film" : "Two Lovers "} `   
+>  `           ] `   
+> `})`
 
 
 **Rechercher une donnée:**
 
-rechercher tous les éléments d'une collection:
+rechercher tous les documents d'une collection:
 
-db.produits.find()
+>` db.produits.find()`
+
+Les opérateurs de recherche:
+
+> `db.inventory.find( { cle1:"val", cle2:"val2" } )`
+
+on peut ajouter des critères de recherches: 
+ 
+   > $gt (plus grand), $lt (plus petit), $gte (plus grand ou égal), $lte
+
+   > $or, $and
+
+   > $in, $all, $exist, $type, $regex
+
+   ex: `> db.produits.find({mill: {$gte:525 }, cent:{$lt:90}})   `
+         `db.inventory.find( { type: { $in: [ 'food', 'snacks' ] } } )`
 
 
+**Filtrer les résultats**
+la methode find accepte un second paramètre qui filtre les résultas affichés:
+
+  > `db.produits.find({dixmill: 525} , **{compteur:1}**)`   # on affiche la col compteur et le champ id
+  > `db.produits.find({dixmill: 525} , {_id:0, compteur:1})`  # _id:0 pour ne pas afficher l'id
 
 
 **Update d'un document :**
