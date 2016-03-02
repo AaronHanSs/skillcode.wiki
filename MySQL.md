@@ -6,7 +6,7 @@
 
 **II - Installation**
 
-**Installer sous Linux**
+* Installer sous Linux
 
 Dans le terminal, entrer :
 
@@ -16,7 +16,7 @@ _mysql-server_ est le logiciel serveur mySQL et _mysql-client_ est le logiciel p
 
 
 
-**Installer sous MAC OS**
+* Installer sous MAC OS
 
 Se rendre sur le site de MySQL et télécharger [l'archive DMG](http://dev.mysql.com/downloads/mysql/#downloads)
 
@@ -44,11 +44,11 @@ Pour accéder au logiciel depuis le terminal, taper :
 Redémarrer le terminal pour que les changements soient pris en compte. 
 
 
-Se connecter au client mysql
+* Se connecter au client mysql
 
 `mysql`
 
-Définir la localisation du serveur (l'hôte), le nom d'utilisateur et le mot de passe :
+* Définir la localisation du serveur (l'hôte), le nom d'utilisateur et le mot de passe :
 
 `mysql -h localhost -u root -pmotdepassetopsecret`
 
@@ -60,11 +60,11 @@ Ou, pour ne pas taper son mot de passe en clair :
 
 `mysql -h localhost -u root -p`
 
-Se connecter
+* Se connecter
 
 `mysql -u root -p`
 
-Se déconnecter
+* Se déconnecter
 
 `Quit ou exit`
 
@@ -76,7 +76,7 @@ Pour se connecter avec ce nouvel utilisateur, il faut entrer :
 
 `mysql -u nom-utilisateur -p`
 
-A chaque connexion, il faut préciser l'encodage :
+* A chaque connexion, il faut préciser l'encodage :
 
 `SET NAMES 'utf8';`
 
