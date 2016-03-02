@@ -102,7 +102,7 @@ Même procédure:
 
 `:q` pour sortir  
 ####Accéder à une Database  
-`Psql dbname`  
+`psql dbname`  
 
 
 ###Gestion des tables  
