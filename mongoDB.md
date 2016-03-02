@@ -119,4 +119,19 @@ Création de l'user:
 **Suppression d'une bd:**
 
 `use <nomdatabase>`
+
 `db.runCommand( { dropDatabase: 1 } )` ou `db.dropDatabase()`
+
+
+**Création de collections et de documents dans une db donnée:**
+
+`use <nomdatabase>`
+
+`db.<nomdelacollection>.insert({<infos du document>})`
+
+ex. de syntaxe d'infos du document : `({name: "Johansson", prenom: "Scarlett"})` 
+
+ex. de syntaxe avec insertion de tableau : `({name: "Johansson", prenom: "Scarlett", "couleurs_preferees: ["vert", "gris", "rose"]})`
+
+
+
