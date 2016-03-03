@@ -149,8 +149,8 @@ Enfin, relancer MySQL :
          
  ## Spécifier le type de données
            
-  +  NOT NULL : empêche d’enregistrer une valeur nulle pour une colonne.
-  +  DEFAULT : attribuer une valeur par défaut si aucune données n’est indiquée pour cette colonne lors de l’ajout d’une ligne dans la table.
+  +  **NOT NULL** : empêche d’enregistrer une valeur nulle pour une colonne.
+  +  **DEFAULT** : attribuer une valeur par défaut si aucune données n’est indiquée pour cette colonne lors de l’ajout d’une ligne dans la table.
 
   +  **PRIMARY KEY** : indiquer si cette colonne est considérée comme clé primaire pour un index.
 
