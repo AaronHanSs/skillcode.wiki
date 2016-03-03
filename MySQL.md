@@ -1,6 +1,6 @@
 **I - Présentation**
 
-Le système de gestion de base de données Mysqlse comporte par défaut de cette façon :  
+Le système de gestion de base de données Mysql se comporte par défaut :  
 
 - Multi plateforme (seulement 2 OS non pris en charge pour le moment)
 
