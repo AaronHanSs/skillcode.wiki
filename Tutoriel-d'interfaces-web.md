@@ -78,8 +78,7 @@ Vous tomberez sur la page d'accueil de Phpmyadmin.
   
   
 
-***
-  
+
 ***
   
 ![](http://www.sylvainlasnier.fr/sites/default/files/styles/large-853/public/328x52xlogo-adminer.png,qitok=oAKWNB5r.pagespeed.ic.PNJNEDIBzB.png)
@@ -110,7 +109,8 @@ Vous tomberez sur la page d'accueil de Adminer.
 
 
 
-
+***
+  
 ***
 
   By Guillaume, Damien, Othman, Alexis
