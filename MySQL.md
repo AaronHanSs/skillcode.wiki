@@ -129,16 +129,17 @@ Enfin, relancer MySQL :
 
 
 **III - CRUD**
-                      ### Commandes SQL de base
+                     
+ #Commandes SQL de base
 
- ## Définir comment vos données sont stockées
+ #Définir comment vos données sont stockées
 
    *  CREATE DATABASE  est utilisé pour créer une nouvelle base de données vide. 
 *     DROP DATABASE   est utilisé pour détruire complètement une base de données existante. 
 *     CREATE TABLE   est utilisé pour créer une nouvelle table dans laquelle vos données seront enregistrées. 
 *     ALTER TABLE   est utilisé pour modifier la définition d'une table existante. 
 *     DROP TABLE    est utilisé pour détruire complètement une table existante. 
-##  Manipuler vos données
+ ###Manipuler vos données
 
    * SELECT est utilisé quand vous voulez lire (ou sélectionner) vos données.  
 *    INSERT est utilisé quand vous voulez ajouter (ou insérer) de nouvelles données. 
