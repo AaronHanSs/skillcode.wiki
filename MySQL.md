@@ -6,6 +6,7 @@
 
 - Pratiquement tous les systèmes relationnels utilisent le langage SQL (The Structured Query Language, en français langage de requête structurée)pour interroger les bases de données.
 
+***
 
 **I - Présentation**
 
