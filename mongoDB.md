@@ -294,3 +294,13 @@ tous les documents repondants au critère sont supprimés,
 un seul document est supprimé.
 
 
+   
+   
+   
+   
+***
+
+   
+   
+   
+By [Antoine](https://github.com/Antoine-SBK), [Bertrand](https://github.com/dupontbertrand), [Caroline](https://github.com/CarolineHe), [Didier](https://github.com/didierClin), [Naïma](https://github.com/anaima) et [Vincent](https://github.com/akvince)
