@@ -1,5 +1,16 @@
 **I - Présentation**
 
+Le système de gestion de base de données Mysqlse comporte par défaut de cette façon :  
+
+- Multi plateforme (seulement 2 OS non pris en charge pour le moment)
+
+- Capable de prévenir la perte de données (data-loss prevention) et de garantir l'intégrité des données
+
+- Particulièrement performant pour l'accès massif et rapide à des informations déjà présentes en base
+
+- Capable de gérer le partitionnement des bases, pour garantir de bonnes performances et une haute disponibilité
+
+- Dispose des fonctionnalités de base de données essentielles, mais n'est pas 100% respectueux du standard SQL
 
 ***
 
