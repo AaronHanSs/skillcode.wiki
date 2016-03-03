@@ -173,9 +173,9 @@ Il est possible d'insérer de multiples lignes en une seule commande :
 
 ####Afficher les DATAS
  
-`SELECT * FROM tablename;`  => pour afficher la table et ses valeurs  
- `\c dbname;` => pour changer de DATABASE  
-`\d` lister les relations  
+`SELECT * FROM tablename;`  : pour afficher la table et ses valeurs  
+ `\c dbname;` : pour changer de DATABASE  
+`\d` : lister les relations  
 
 ####Type de Data  
 http://www.postgresql.org/docs/9.4/static/datatype.html  
