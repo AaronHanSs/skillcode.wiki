@@ -134,11 +134,11 @@ Commandes SQL de base
 
    Définir comment vos données sont stockées
 
-   CREATE DATABASE  est utilisé pour créer une nouvelle base de données vide. 
-   DROP DATABASE   est utilisé pour détruire complètement une base de données existante. 
-   CREATE TABLE   est utilisé pour créer une nouvelle table dans laquelle vos données seront enregistrées. 
-   ALTER TABLE   est utilisé pour modifier la définition d'une table existante. 
-   DROP TABLE    est utilisé pour détruire complètement une table existante. 
+   °CREATE DATABASE  est utilisé pour créer une nouvelle base de données vide. 
+   °DROP DATABASE   est utilisé pour détruire complètement une base de données existante. 
+   °CREATE TABLE   est utilisé pour créer une nouvelle table dans laquelle vos données seront enregistrées. 
+   °ALTER TABLE   est utilisé pour modifier la définition d'une table existante. 
+   °DROP TABLE    est utilisé pour détruire complètement une table existante. 
   Manipuler vos données
 
   SELECT est utilisé quand vous voulez lire (ou sélectionner) vos données.  
