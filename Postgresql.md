@@ -30,7 +30,7 @@ A l'écriture de ce wiki, la version stable la plus récente est la 9.5
   
 Si vous êtes sous mac, consultez le lien suivant :  
 https://www.digitalocean.com/community/tutorials/how-to-use-postgresql-with-your-ruby-on-rails-application-on-ubuntu-14-04  
-(très peu de différences avec l'installation Linux)  
+*(très peu de différences avec l'installation Linux)*  
 
 
 ##Installation Linux  
