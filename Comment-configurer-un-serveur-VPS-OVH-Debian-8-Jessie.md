@@ -98,7 +98,7 @@
 1. $ **`./letsencrypt-auto certonly --standalone`**
 1. Entrer votre adresse e-mail, accepter la license, puis rentrer votre nom de domaine sous la forme toto.fr www.toto.fr
 1. Changer la config par le fichier donné avec **`sudo nano /etc/nginx/sites-available/toto.fr`** 
-1. Se rendre dans /opt/letsencrypt et générer la clef $ **`sudo openssl dhparam -out dhparams.pem 4096`**
+1. Se rendre dans /opt/letsencrypt et générer la clef $ **`sudo openssl dhparams -out dhparams.pem 4096`**
 1. Revenez dans votre dossier personnel avec un **`cd`**
 1. Puis démarrez Nginx  **`sudo service nginx restart`**
 1. Tester votre site sur navigateur, puis rentrez l'URL dans [https://www.ssllabs.com/ssltest/](https://www.ssllabs.com/ssltest/) afin de le tester.
