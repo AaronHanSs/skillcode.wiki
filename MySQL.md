@@ -162,7 +162,7 @@ Commandes SQL de base
 Exemple :
 « toto » en CHAR(12) donne : "toto     "
 
-  * VARCHAR(n) est un type de données de longueur variable avec au maximum n caractères stockée + stockage de la longueur du texte (en général sur 2 octets) et pas de remplissage à blanc.
+ *  VARCHAR(n) est un type de données de longueur variable avec au maximum n caractères stockée + stockage de la longueur du texte (en général sur 2 octets) et pas de remplissage à blanc.
 
 Exemple « toto » en VARCHAR(12) donne : 04"toto"
  
