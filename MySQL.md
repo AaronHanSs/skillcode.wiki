@@ -1,3 +1,12 @@
+**INTRO**
+
+- MySQL est un système de gestion de base de données relationnelles (SGDBR).
+
+- Une base de données relationnelles est une base de données où l'information est organisée dans des tableaux à deux dimensions appelés des relations ou tables.
+
+- Pratiquement tous les systèmes relationnels utilisent le langage SQL (The Structured Query Language, en français langage de requête structurée)pour interroger les bases de données.
+
+
 **I - Présentation**
 
 Le système de gestion de base de données Mysql se comporte par défaut :  
