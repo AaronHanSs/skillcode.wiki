@@ -1,3 +1,6 @@
+![logo mongodb](http://tapainc.com/images/MongoDB.png)
+
+
 #Présentation
 
 MongoDB est un système moderne de gestion de base de données NoSQL, en open source (licence GNU Affero).
@@ -27,12 +30,12 @@ Particularités de MongoDB :
 
 **Messages d'erreurs possibles et résolutions :**
 
-**message d'erreur:**
+**Message d'erreur:**
 
 `2015-03-06T21:01:15.526-0800 I CONTROL  [initandlisten] ** WARNING: /sys/kernel/mm/transparent_hugepage/defrag is 'always'.
 2015-03-06T21:01:15.526-0800 I CONTROL  [initandlisten] **        We suggest setting it to 'never'`
 
-**résolution :**
+**Résolution :**
 
 `sudo nano /etc/init/mongod.conf`
 
@@ -41,7 +44,7 @@ entre
 et
 `end script`
 
-*copier :*
+*Copier :*
 
 `if test -f /sys/kernel/mm/transparent_hugepage/enabled; then
    echo never > /sys/kernel/mm/transparent_hugepage/enabled
@@ -50,7 +53,7 @@ if test -f /sys/kernel/mm/transparent_hugepage/defrag; then
    echo never > /sys/kernel/mm/transparent_hugepage/defrag
 fi`
 
-**message d'erreur:**
+**Message d'erreur:**
 
 `MongoDB shell version: 3.2.3
    connecting to: test
@@ -158,7 +161,7 @@ ex. de syntaxe avec insertion de tableau : `({name: "Johansson", prenom: "Scarle
 
 #Les opérations CRUD 
 
-###Insérer un document dans une collection:
+####Insérer un document dans une collection:
 
 >`db.<nomdelacollection>.insertOne(`  
 >  `{`   
@@ -181,7 +184,7 @@ ex. de syntaxe avec insertion de tableau : `({name: "Johansson", prenom: "Scarle
 > `db.<nomdelacollection>.insert(`
 >      `{`   
 >         `name: "Pierre",`
->         `age: 20,
+>         `age: 20,`
 >         `status: "etudiant"`   
 >      `})`
  
@@ -196,9 +199,9 @@ ex. de syntaxe avec insertion de tableau : `({name: "Johansson", prenom: "Scarle
 > `})`
 
 
-###Rechercher une donnée:
+####Rechercher une donnée:
 
-**rechercher tous les documents d'une collection:**
+**Rechercher tous les documents d'une collection:**
 
 >` db.produits.find()`
 
@@ -206,7 +209,7 @@ Les opérateurs de recherche:
 
 > `db.inventory.find( { cle1:"val", cle2:"val2" } )`
 
-on peut ajouter des critères de recherches: 
+On peut ajouter des critères de recherches: 
  
    * $gt (plus grand), $lt (plus petit), $gte (plus grand ou égal), $lte
 
@@ -227,8 +230,16 @@ la methode find() accepte un second paramètre qui filtre les résultats affich�
 ***Trier les résultats:***
 > `db.produits.find({mill : {$in: [500, 600, 700]}}).sort({mill:1})`      # mill:-1 tri desc
 
+On peut compter les résultats filtrés avec la méthode `db.<nomdelacollection>.find().count()`
 
-###Update d'un document :
+   ex: > `db.<nomdelacollection>.find( { ord_dt: { $gt: new Date('01/01/2012') } } ).count()`   
+Même commande que :    
+   ex: > `db.<nomdelacollection>.count( { ord_dt: { $gt: new Date('01/01/2012') } } )`   
+
+Cette commande va compter le nombre de documents dans la collection avec le champ "ord_dt" plus grand que new Date('01/01/2012')   
+
+
+####Update d'un document :
 
 > `db.<nomdelacollection>.updateOne()`    # update unique,   
 > `db.<nomdelacollection>.update()` 	
@@ -268,7 +279,7 @@ Le premier paramètre sélectionne les documents, le second contient la valeur a
   la valeur est ajoutée si elle n'est pas déjà présente dans le tableau.
 
 
-###Supprimer un document
+####Supprimer un document
 
 **retirer tous les documents d'une collection:**
 
