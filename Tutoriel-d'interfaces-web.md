@@ -38,6 +38,7 @@ Vous tomberez sur la page d'accueil de mywebsql.
   
 ***
   
+![](http://grafists.com/wp-content/uploads/2014/10/phpmyadmin-logo-gigante-quadrado.400.400.s.jpg)
   
 # Phpmyadmin
   
@@ -79,6 +80,7 @@ Vous tomberez sur la page d'accueil de Phpmyadmin.
   
 ***
   
+![](http://www.sylvainlasnier.fr/sites/default/files/styles/large-853/public/328x52xlogo-adminer.png,qitok=oAKWNB5r.pagespeed.ic.PNJNEDIBzB.png)
   
 # Adminer
   
