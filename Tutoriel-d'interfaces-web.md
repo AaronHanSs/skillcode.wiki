@@ -1,6 +1,6 @@
-- Mywebsql
-- Phpmyadmin
-- Adminer
+- Mywebsql ( mySQL, Postgres, SQLight )
+- Phpmyadmin ( mySQL )
+- Adminer ( mySQL, Postgres, SQLight )
 
 
 ***
