@@ -1,1 +1,1 @@
-By Antoine, Bertrand, Caroline, Didier, Naïma et Vincent  
+By Guillaume, Damien, Othman, Alexis
