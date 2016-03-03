@@ -130,27 +130,24 @@ Enfin, relancer MySQL :
 
 **III - CRUD**
 
-Commandes SQL de base
-
-
-  Définir comment vos données sont stockées
-
-   +  CREATE DATABASE  est utilisé pour créer une nouvelle base de données vide. 
-   +  DROP DATABASE   est utilisé pour détruire complètement une base de données existante. 
-   +  CREATE TABLE   est utilisé pour créer une nouvelle table dans laquelle vos données seront enregistrées. 
-   +  ALTER TABLE   est utilisé pour modifier la définition d'une table existante. 
-   +  DROP TABLE    est utilisé pour détruire complètement une table existante. 
+ 
+## Définir comment vos données sont stockées
+   +  **CREATE DATABASE**  est utilisé pour créer une nouvelle base de données vide. 
+   +  **DROP DATABASE**   est utilisé pour détruire complètement une base de données existante. 
+   +  **CREATE TABLE**   est utilisé pour créer une nouvelle table dans laquelle vos données seront enregistrées. 
+   +  **ALTER TABLE**   est utilisé pour modifier la définition d'une table existante. 
+   +  **DROP TABLE**    est utilisé pour détruire complètement une table existante. 
   
-  Manipuler vos données
+  ## Manipuler vos données
 
-  +  SELECT est utilisé quand vous voulez lire (ou sélectionner) vos données.  
-  +  INSERT est utilisé quand vous voulez ajouter (ou insérer) de nouvelles données. 
-  +  UPDATE est utilisé quand vous voulez modifier (ou actualiser) des données existantes. 
-  +  DELETE est utilisé quand vous voulez enlever (ou supprimer) des données existantes. 
-  +  REPLACE est utilisé quand vous voulez ajouter ou modifier (ou remplacer) des données existantes ou non. 
-  + TRUNCATE est utilisé quand vous voulez vider (ou supprimer) toutes les données d'un modèle. 
+  +  **SELECT** est utilisé quand vous voulez lire (ou sélectionner) vos données.  
+  +  **INSERT** est utilisé quand vous voulez ajouter (ou insérer) de nouvelles données. 
+  +  **UPDATE** est utilisé quand vous voulez modifier (ou actualiser) des données existantes. 
+  +  **DELETE** est utilisé quand vous voulez enlever (ou supprimer) des données existantes. 
+  +  **REPLACE** est utilisé quand vous voulez ajouter ou modifier (ou remplacer) des données existantes ou non. 
+  + **TRUNCATE** est utilisé quand vous voulez vider (ou supprimer) toutes les données d'un modèle. 
          
- Spécifier le type de données
+ ## Spécifier le type de données
            
   +  NOT NULL : empêche d’enregistrer une valeur nulle pour une colonne.
   +  DEFAULT : attribuer une valeur par défaut si aucune données n’est indiquée pour cette colonne lors de l’ajout d’une ligne dans la table.
@@ -165,6 +162,42 @@ Exemple :
  +  VARCHAR(n) est un type de données de longueur variable avec au maximum n caractères stockée + stockage de la longueur du texte (en général sur 2 octets) et pas de remplissage à blanc.
 
 Exemple « toto » en VARCHAR(12) donne : 04"toto"
+ 
+
+***
+
+
+# I] CREATE 
+ * créer une base de données: 
+   `CREATE DATABASE nom_de_la_db`  ou `CREATE DATABASE IF NOT EXISTS nom_de_la_db` (pour etre sur de créer une db qui n'existe pas encore )
+ * créér une table :
+    `CREATE TABLE nom_de_la_table`
+ * Insérer une ligne en spécifiant toutes les colonnes :
+   `INSERT INTO table VALUES ('valeur 1', 'valeur 2', …)`
+
+   _Cette syntaxe possède les avantages et inconvénients suivants :_
+   * Obliger de remplir toutes les données, tout en respectant l’ordre des colonnes.
+*    Il n’y a pas le nom de colonne, donc les fautes de frappe sont limitées. Par ailleurs, les colonnes peuvent être renommées sans avoir à changer la requête.
+*    L’ordre des colonnes doit resté identique sinon certaines valeurs prennent le risque d’être complétée dans la mauvaise colonne.
+
+ * Insérer une ligne en spécifiant seulement les colonnes souhaitées :
+  `INSERT INTO'table (nom_colonne_1, nom_colonne_2, ...
+    VALUES ('valeur 1', 'valeur 2', …)`
+  Cette deuxième solution est très similaire, excepté qu’il faut indiquer le nom     des colonnes avant « VALUES ».
+  
+  _On peut aussi insérer plusieurs lignes à la fois_
+  ex :
+
+
+`INSERT INTO client (prenom, nom, ville, age)
+  VALUES
+ ('Rébecca', 'Armand', 'Saint-Didier-des-Bois', 24),
+ ('Aimée', 'Hebert', 'Marigny-le-Châtel', 36),
+ ('Marielle', 'Ribeiro', 'Maillères', 27),
+ ('Hilaire', 'Savary', 'Conie-Molitard', 58);`
+
+
+
  
 
 ***
