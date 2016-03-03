@@ -16,6 +16,8 @@ Particularités de MongoDB :
 * les documents sont crées en format JSON (JavaScript Object Notation) qui ont une structure spécifique des données.
 
 #Installation
+
+### Sous Debian/Ubuntu   
 1. Importer la clé publique utilisée par le système de gestion des paquets:
 `sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv EA312927`
 
@@ -66,6 +68,19 @@ L'erreur est apparue car un processus fantôme était utilisait le port 27017, d
 **résolution :**
 
 *Reboot l'ordinateur* : `sudo reboot`
+
+
+###Sous Mac/OS :   
+
+**Install MongoDB Community Edition with Homebrew
+
+	brew update
+
+	brew install mongodb
+
+**Install MongoDB Community Edition Manually
+
+	Download the binaries from https://www.mongodb.org/downloads
 
 #Utilisation
 **Pour start MongoDB dans un terminal:**
