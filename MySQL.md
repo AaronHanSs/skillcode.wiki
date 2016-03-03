@@ -152,14 +152,14 @@ Enfin, relancer MySQL :
   +  NOT NULL : empêche d’enregistrer une valeur nulle pour une colonne.
   +  DEFAULT : attribuer une valeur par défaut si aucune données n’est indiquée pour cette colonne lors de l’ajout d’une ligne dans la table.
 
-  +  PRIMARY KEY : indiquer si cette colonne est considérée comme clé primaire pour un index.
+  +  **PRIMARY KEY** : indiquer si cette colonne est considérée comme clé primaire pour un index.
 
-  +  CHAR(n) est un type de données qui respecte de la longueur dont n caractères stockée même si la longueur du texte est inférieure à n, il y aura alors un remplissage à blanc.
+  +  **CHAR**(n) est un type de données qui respecte de la longueur dont n caractères stockée même si la longueur du texte est inférieure à n, il y aura alors un remplissage à blanc.
 
 Exemple :
 « toto » en CHAR(12) donne : "toto     "
 
- +  VARCHAR(n) est un type de données de longueur variable avec au maximum n caractères stockée + stockage de la longueur du texte (en général sur 2 octets) et pas de remplissage à blanc.
+ +  **VARCHAR**(n) est un type de données de longueur variable avec au maximum n caractères stockée + stockage de la longueur du texte (en général sur 2 octets) et pas de remplissage à blanc.
 
 Exemple « toto » en VARCHAR(12) donne : 04"toto"
  
@@ -191,10 +191,10 @@ Exemple « toto » en VARCHAR(12) donne : 04"toto"
 
 `INSERT INTO client (prenom, nom, ville, age)
   VALUES
- ('Rébecca', 'Armand', 'Saint-Didier-des-Bois', 24),
- ('Aimée', 'Hebert', 'Marigny-le-Châtel', 36),
- ('Marielle', 'Ribeiro', 'Maillères', 27),
- ('Hilaire', 'Savary', 'Conie-Molitard', 58);`
+  ('Rébecca', 'Armand', 'Saint-Didier-des-Bois', 24),
+  ('Aimée', 'Hebert', 'Marigny-le-Châtel', 36),
+  ('Marielle', 'Ribeiro', 'Maillères', 27),
+  ('Hilaire', 'Savary', 'Conie-Molitard', 58);`
 
 
 
