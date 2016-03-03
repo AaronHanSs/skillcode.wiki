@@ -228,7 +228,7 @@ la methode find() accepte un second paramètre qui filtre les résultats affich�
   > `db.produits.find({dixmill: 525} , {_id:0, compteur:1})`  # _id:0 ne pas afficher l'id   
 
 ***Trier les résultats:***
-> `db.produits.find({mill : {$in: [500, 600, 700]}}).sort({mill:1})`      # mill:-1 tri desc
+> `db.produits.find({mill : {$in: [500, 600, 700]}}).sort({mill:1})`      # mill:-1 tri décroissant
 
 On peut compter les résultats filtrés avec la méthode `db.<nomdelacollection>.find().count()`
 
