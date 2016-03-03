@@ -72,13 +72,13 @@ L'erreur est apparue car un processus fantôme était utilisait le port 27017, d
 
 ###Sous Mac/OS :   
 
-**Install MongoDB Community Edition with Homebrew
+**Install MongoDB Community Edition with Homebrew**
 
 	brew update
 
 	brew install mongodb
 
-**Install MongoDB Community Edition Manually
+**Install MongoDB Community Edition Manually**
 
 	Download the binaries from https://www.mongodb.org/downloads
 
