@@ -129,7 +129,7 @@ Enfin, relancer MySQL :
 
 
 **III - CRUD**
-                      #Commandes SQL de base
+                      ### Commandes SQL de base
 
  ## Définir comment vos données sont stockées
 
@@ -147,7 +147,7 @@ Enfin, relancer MySQL :
 *    REPLACE est utilisé quand vous voulez ajouter ou modifier (ou remplacer) des données existantes ou non. 
 *    TRUNCATE est utilisé quand vous voulez vider (ou supprimer) toutes les données d'un modèle. 
          
- ###  Spécifier le type de données
+      # Spécifier le type de données
            
      * NOT NULL : empêche d’enregistrer une valeur nulle pour une colonne.
 *      DEFAULT : attribuer une valeur par défaut si aucune données n’est indiquée pour cette colonne lors de l’ajout d’une ligne dans la table.
