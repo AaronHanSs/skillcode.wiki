@@ -27,6 +27,9 @@ A l'écriture de ce wiki, la version stable la plus récente est la 9.5
 
 
 ##Installation Linux  
+  
+  Si vous êtes sous mac, consultez le lien suivant :  
+https://www.digitalocean.com/community/tutorials/how-to-use-postgresql-with-your-ruby-on-rails-application-on-ubuntu-14-04 
 
 - `sudo apt-get update`  
 
@@ -75,8 +78,6 @@ Même procédure:
 
 - Supprimer un rôle:  
 `DROP ROLE name;`  
-Pour les utilisateurs de mac, consultez le lien suivant :  
-https://www.digitalocean.com/community/tutorials/how-to-use-postgresql-with-your-ruby-on-rails-application-on-ubuntu-14-04  
 
 ##Gestion de Database  
 #####Créer une Database  
