@@ -169,7 +169,7 @@ Exemple « toto » en VARCHAR(12) donne : 04"toto"
 
 # I] CREATE 
  * créer une base de données: 
-   `CREATE DATABASE nom_de_la_db`  ou `CREATE DATABASE IF NOT EXISTS nom_de_la_db` (pour etre sur de créer une db qui n'existe pas encore )
+   `CREATE DATABASE nom_de_la_db`  ou `CREATE DATABASE IF NOT EXISTS nom_de_la_db` (pour être sur de créer une db qui n'existe pas encore )
  * créér une table :
     `CREATE TABLE nom_de_la_table`
  * Insérer une ligne en spécifiant toutes les colonnes :
