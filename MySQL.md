@@ -134,33 +134,33 @@ Commandes SQL de base
 
    Définir comment vos données sont stockées
 
-   °CREATE DATABASE  est utilisé pour créer une nouvelle base de données vide. 
-   °DROP DATABASE   est utilisé pour détruire complètement une base de données existante. 
-   °CREATE TABLE   est utilisé pour créer une nouvelle table dans laquelle vos données seront enregistrées. 
-   °ALTER TABLE   est utilisé pour modifier la définition d'une table existante. 
-   °DROP TABLE    est utilisé pour détruire complètement une table existante. 
-  Manipuler vos données
+   * CREATE DATABASE  est utilisé pour créer une nouvelle base de données vide. 
+*    DROP DATABASE   est utilisé pour détruire complètement une base de données existante. 
+*    CREATE TABLE   est utilisé pour créer une nouvelle table dans laquelle vos données seront enregistrées. 
+*    ALTER TABLE   est utilisé pour modifier la définition d'une table existante. 
+*    DROP TABLE    est utilisé pour détruire complètement une table existante. 
+    Manipuler vos données
 
-  SELECT est utilisé quand vous voulez lire (ou sélectionner) vos données.  
-  INSERT est utilisé quand vous voulez ajouter (ou insérer) de nouvelles données. 
-  UPDATE est utilisé quand vous voulez modifier (ou actualiser) des données existantes. 
-  DELETE est utilisé quand vous voulez enlever (ou supprimer) des données existantes. 
-  REPLACE est utilisé quand vous voulez ajouter ou modifier (ou remplacer) des données existantes ou non. 
-  TRUNCATE est utilisé quand vous voulez vider (ou supprimer) toutes les données d'un modèle. 
+  * SELECT est utilisé quand vous voulez lire (ou sélectionner) vos données.  
+*   INSERT est utilisé quand vous voulez ajouter (ou insérer) de nouvelles données. 
+*   UPDATE est utilisé quand vous voulez modifier (ou actualiser) des données existantes. 
+*   DELETE est utilisé quand vous voulez enlever (ou supprimer) des données existantes. 
+*   REPLACE est utilisé quand vous voulez ajouter ou modifier (ou remplacer) des données existantes ou non. 
+*   TRUNCATE est utilisé quand vous voulez vider (ou supprimer) toutes les données d'un modèle. 
          
   Spécifier le type de données
            
-NOT NULL : empêche d’enregistrer une valeur nulle pour une colonne.
-DEFAULT : attribuer une valeur par défaut si aucune données n’est indiquée pour cette colonne lors de l’ajout d’une ligne dans la table.
+* NOT NULL : empêche d’enregistrer une valeur nulle pour une colonne.
+* DEFAULT : attribuer une valeur par défaut si aucune données n’est indiquée pour cette colonne lors de l’ajout d’une ligne dans la table.
 
-PRIMARY KEY : indiquer si cette colonne est considérée comme clé primaire pour un index.
+* PRIMARY KEY : indiquer si cette colonne est considérée comme clé primaire pour un index.
 
-CHAR(n) est un type de données qui respecte de la longueur dont n caractères stockée même si la longueur du texte est inférieure à n, il y aura alors un remplissage à blanc.
+* CHAR(n) est un type de données qui respecte de la longueur dont n caractères stockée même si la longueur du texte est inférieure à n, il y aura alors un remplissage à blanc.
 
 Exemple :
 « toto » en CHAR(12) donne : "toto     "
 
-VARCHAR(n) est un type de données de longueur variable avec au maximum n caractères stockée + stockage de la longueur du texte (en général sur 2 octets) et pas de remplissage à blanc.
+* VARCHAR(n) est un type de données de longueur variable avec au maximum n caractères stockée + stockage de la longueur du texte (en général sur 2 octets) et pas de remplissage à blanc.
 
 Exemple « toto » en VARCHAR(12) donne : 04"toto"
  
