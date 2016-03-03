@@ -25,12 +25,16 @@ A l'écriture de ce wiki, la version stable la plus récente est la 9.5
 
 - Communauté postgresql est plus active
 
+  
+##Installation Mac  
+  
+Si vous êtes sous mac, consultez le lien suivant :  
+https://www.digitalocean.com/community/tutorials/how-to-use-postgresql-with-your-ruby-on-rails-application-on-ubuntu-14-04
+
 
 ##Installation Linux  
   
-  Si vous êtes sous mac, consultez le lien suivant :  
-https://www.digitalocean.com/community/tutorials/how-to-use-postgresql-with-your-ruby-on-rails-application-on-ubuntu-14-04 
-
+   
 - `sudo apt-get update`  
 
 - `sudo apt-get install postgresql`  
