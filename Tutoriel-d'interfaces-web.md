@@ -77,6 +77,8 @@ dans le fichier /etc/nginx/sites-available/default
 Vous tomberez sur la page d'accueil de Phpmyadmin.
   
   
+
+***
   
 ***
   
@@ -105,4 +107,10 @@ dans le fichier /etc/nginx/sites-available/default
   
   
 Vous tomberez sur la page d'accueil de Adminer.
-  
+
+
+
+
+***
+
+  By Guillaume, Damien, Othman, Alexis
