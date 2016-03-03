@@ -26,7 +26,7 @@ A l'écriture de ce wiki, la version stable la plus récente est la 9.5
 - Communauté postgresql est plus active
 
 
-##Install and configuration  
+##Installation Linux  
 
 - `sudo apt-get update`  
 
