@@ -38,7 +38,7 @@ Vous tomberez sur la page d'accueil de mywebsql.
   
 ***
   
-![](http://grafists.com/wp-content/uploads/2014/10/phpmyadmin-logo-gigante-quadrado.400.400.s.jpg)
+![](http://blog.benjaminperrin.fr/wp-content/uploads/2013/04/phpmyadmin_mysql.jpg)
   
 # Phpmyadmin
   
