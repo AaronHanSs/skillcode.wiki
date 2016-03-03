@@ -3,7 +3,7 @@
 
 1. Par précaution nous allons supprimer l'adresse ip du serveur distant de notre fichier known_hosts pour éviter tout problème d'adresse existante => $ **`ssh-keygen -R 000.000.000.000`** et l'url **`ssh-keygen -R vps000000.ovh.net`**
 1. Se connecter en SSH sur son serveur VPS en root => $ **`ssh root@vps000000.ovh.net`**
-1. Mettre à jour le serveur en faisant => $ **`apt-get update et apt-get upgrade`**
+1. Mettre à jour le serveur en faisant => $ **`apt-get update && apt-get upgrade`**
 1. Créer un utilisateur => # **`adduser toto`**
 1. Ajouter l'utilisateur au groupe sudo => $ **`gpasswd -a toto sudo`**
 1. Générer sa clé SSH (si pas encore fait)
