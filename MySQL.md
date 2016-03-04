@@ -128,7 +128,7 @@ Enfin, relancer MySQL :
 ***
 
 
-**III - CRUD**
+# **III - CRUD**
 
  
 #### Définir comment vos données sont stockées
