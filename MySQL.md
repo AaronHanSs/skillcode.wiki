@@ -238,14 +238,14 @@ récupérer de la donnée à partir de la base de données, les tables, les colo
 *  Mèttre à jour la base de données :
 
 
- **Commande:** `UPDATE table SET
+  **Commande:** `UPDATE table SET
         column1=value1,
         column2=value2,
         ...
         columnk=valuek
         [WHERE condition(s)];`
 
-**Exemple:** `UPDATE Students SET 
+  **Exemple:** `UPDATE Students SET 
        LastName='Jones' WHERE
         StudentID=987654321;
  UPDATE Students SET 
