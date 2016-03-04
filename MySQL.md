@@ -300,6 +300,7 @@ le Site MYSQL: http://sql.sh/
   
 
 *  La commande mysql fournit la possibilité d’utiliser directement du SQL en utilisant l’option -e (execute) de la sorte :
+
 `mysql -u root -p -e "show databases;"`
 
  ![](http://www.it-connect.fr/wp-content-itc/uploads/2013/08/MySQLShowGrants02.png)
@@ -318,6 +319,85 @@ _Elle affiche un résultat utilisable par un script sans demander de mot de pass
 * base3
 * ...
 ***
+**Ajouter des utilisateurs MySQL**
+
+*  Dans un premier temps, on se connecte au serveur MySQL en root :
+ 
+ `mysql -u root -p`
+
+*  lancer la commande SQL de création d’utilisateur ("nouvel_user" avec un mot de passe "nouvel_user_mot_de_passe" auquel on donne tous les droits (uniquement depuis la machine, en localhost):
+
+ `GRANT ALL PRIVILEGES ON *.* TO 'nouvel_user'@'localhost' IDENTIFIED BY 'nouvel_user_mot_de_passe' WITH GRANT OPTION;`
+
+**Voir les utilisateurs disponibles**
+
+ `select user,host from mysql.user;`
+
+ ![](http://www.it-connect.fr/wp-content-itc/uploads/2013/08/MySQLShowGrants01.png)
+
+**Voir les droits d’un utilisateur sur les bases de données**
+
+ `show grants for "nom_du_user"@"localhost";`
+
+_ Nous voyons alors les différents droits de'un utilisateur ic par exemple “neoflow”, sur les bases de données du serveur._
+
+ ![](http://www.it-connect.fr/wp-content-itc/uploads/2013/08/MySQLShowGrants03.png)
+
+**Administration des utilisateurs**
+
+*  Exemple : ajouter un utilisateur 'toto' et lui donner accès uniquement à la base 'donnees_de_toto':
+
+  `INSERT INTO user(host,user,password) VALUES('localhost','toto',PASSWORD('toto_pass'));`
+
+
+  `INSERT INTO db VALUES('localhost','toto','donnees_de_toto','Y','Y','Y','Y','Y','Y','Y','Y','Y');`
+
+ _N'oubliez pas que le mot de passe doit être encrypté._
+ _Il est généré à l'aide de la fonction PASSWORD() de MySQL._
+
+ *  Pour le changer :
+
+   `UPDATE user SET password=password('nouveau_mot_de_passe')
+       WHERE user='toto';`
+
+  **Droits des utilisateurs**
+
+  Ajout de droits
+
+  *  Exemple 1 : donner à l'utilisateur 'toto' tous les droits d'accès à toutes les bases à partir de n'importe quelle machine.
+
+ _Sous UNIX_ 
+
+  ` GRANT ALL PRIVILEGES ON *
+     TO toto
+   IDENTIFED BY 'password';`
+
+*  Exemple 2 : donner à tout le monde les droits de consultation de la base Fournisseurs.
+
+ _Sous UNIX_
+ 
+`GRANT SELECT ON Fournisseurs
+TO PUBLIC;`
+
+*  Exemple 3 : donner à user1 et user2 le droit de mise à jour sur la base Fournisseurs.
+
+_Sous UNIX_
+ 
+ `GRANT UPDATE ON Fournisseurs
+TO user1,user2;`
+
+**Suppression de droits**
+
+_La commande de suppression est sensiblement la même que celle d'ajout._
+ 
+*  Exemple : supprimer à user1 le droit de mise à jour sur la base Fournisseurs.
+
+ _Sous UNIX_
+ 
+ `REVOKE UPDATE ON Fournisseurs
+   TO user1;`
+
+
 
 
 
