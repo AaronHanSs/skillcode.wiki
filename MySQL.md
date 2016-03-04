@@ -195,7 +195,7 @@ Exemple « toto » en VARCHAR(12) donne : 04"toto"
   ('Aimée', 'Hebert', 'Marigny-le-Châtel', 36),
   ('Marielle', 'Ribeiro', 'Maillères', 27),
   ('Hilaire', 'Savary', 'Conie-Molitard', 58);`
-
+***
 # II] READ
 récupérer de la donnée à partir de la base de données, les tables, les colonnes ou les lignes dans les colonnes . Pour cela on utilise le « **SELECT** » en précisant la ou les colonnes , et « **FROM** » pour sélectionner les tables dans lesquelles se trouvent les colonnes. On peut aussi cibler les alias des colonnes et ajouter des conditions afin de filtrer nos recherches.  
 
@@ -227,7 +227,30 @@ récupérer de la donnée à partir de la base de données, les tables, les colo
        GROUP BY Points
        HAVING Points > 10
         ORDER BY Cnt, Points DESC;`
- 
+***
+# III] UPDATE
+
+*  La syntaxe basique d’une requête utilisant UPDATE est la suivante :
+ `UPDATE table
+ SET nom_colonne_1 = 'nouvelle valeur'
+ WHERE condition`
+
+*  Mèttre à jour la base de données :
+ **Commande:** 
+`UPDATE table SET
+        column1=value1,
+        column2=value2,
+        ...
+        columnk=valuek
+        [WHERE condition(s)]; `
+**Exemple:**
+`UPDATE Students SET 
+       LastName='Jones' WHERE
+        StudentID=987654321;
+ UPDATE Students SET 
+       LastName='Jones', Major='Theatre' 
+        WHERE StudentID=987654321 OR
+      (MAJOR='Art' AND FirstName='Pete');`
 ***
 
 
