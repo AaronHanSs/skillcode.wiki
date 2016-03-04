@@ -196,10 +196,38 @@ Exemple « toto » en VARCHAR(12) donne : 04"toto"
   ('Marielle', 'Ribeiro', 'Maillères', 27),
   ('Hilaire', 'Savary', 'Conie-Molitard', 58);`
 
+# II] READ
+récupérer de la donnée à partir de la base de données, les tables, les colonnes ou les lignes dans les colonnes . Pour cela on utilise le « **SELECT** » en précisant la ou les colonnes , et « **FROM** » pour sélectionner les tables dans lesquelles se trouvent les colonnes. On peut aussi cibler les alias des colonnes et ajouter des conditions afin de filtrer nos recherches.  
 
+*  Sélectionner des colonnes d'une table :  
+  `SELECT column1,column2,... FROM table;`
+*  Récupérer des données de façon ordonnée :
+  `SELECT column1,column2,...
+        FROM table
+        [ORDER BY column(s) [DESC]];` 
+*  Récupérer l'alias d'une colonne :
+   `SELECT column1 [AS alias1],
+        column2 [AS alias2], …`
+*  Sélection  par multiple critères :
 
+  **Commande:** `SELECT [DISTINCT]                
+        column1 [AS alias1],
+        column2 [AS alias2], ...
+        FROM table1 [alias1],
+         table2 [alias2],...
+        [WHERE condition(s)]
+        [GROUP BY column(s)]
+        [HAVING condition(s)]
+        [ORDER BY column(s) [DESC]];`
+
+ **Exemple:** `SELECT Points, COUNT(*) AS Cnt
+       FROM Students S,Assignments A 
+       WHERE S.StudentID=A.StudentID AND 
+       A.AssignmentID=12
+       GROUP BY Points
+       HAVING Points > 10
+        ORDER BY Cnt, Points DESC;`
  
-
 ***
 
 
