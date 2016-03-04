@@ -239,11 +239,11 @@ récupérer de la donnée à partir de la base de données, les tables, les colo
 
 
   **Commande:** `UPDATE table SET
-        column1=value1,
-        column2=value2,
+        _column1=value1,_
+        _column2=value2,_
         ...
-        columnk=valuek
-        [WHERE condition(s)];`
+        _columnk=valuek_
+        [WHERE _condition(s)_];`
 
   **Exemple:** `UPDATE Students SET 
        LastName='Jones' WHERE
@@ -252,6 +252,27 @@ récupérer de la donnée à partir de la base de données, les tables, les colo
        LastName='Jones', Major='Theatre' 
         WHERE StudentID=987654321 OR
       (MAJOR='Art' AND FirstName='Pete');`
+***
+# V] DELETE
+
+*  La syntaxe pour supprimer des lignes est la suivante :
+ `DELETE FROM _table_
+   WHERE _condition_`
+*  Supprimer la base de données:
+
+**Commande:**  `DELETE FROM _table_
+        [WHERE _condition(s)_];
+
+
+
+(Omit WHERE to delete all data) `
+
+**Exemple:** `DELETE FROM Students 
+        WHERE LastName='Smith';
+DELETE FROM Students 
+        WHERE LastName like '%Smith%';
+       AND FirstName='John';
+DELETE FROM Students;`
 
 ***
 
