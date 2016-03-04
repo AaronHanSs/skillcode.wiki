@@ -272,7 +272,51 @@ DELETE FROM Students
 DELETE FROM Students;`
  
 pour plus de commandes et d'info voici une cheat sheet MYSQL : :http://cse.unl.edu/~sscott/ShowFiles/SQL/CheatSheet/SQLCheatSheet.html
+le Site MYSQL: http://sql.sh/
+***
+#### Informations suplementaires
 
+**Exporter des bases de donnée dans un fichier**
+
+*  La commande suivante exportera le contenu de l’ensemble des bases de données du serveur vers le fichier serveur.sql, le mot de passe de l’utilisateur (ici root) vous sera demandé :
+
+`mysqldump --all-databases -u root -p > serveur.sql`
+
+*  Pour éviter la demande de mot de passe de l’utilisateur (utile lors de l’utilisation dans un script par exemple), il suffit de changer l’option -p en --password=mot_de_passe_root comme :
+
+ `mysqldump --all-databases -u root --password=mot_de_passe_root > serveur.sql`
+
+*  Pour n’exporter que le contenu d’une seule base, il est nécessaire de préciser son nom (par exemple ma_base ici) de la sorte :
+
+ `mysqldump -u root --password=mot_de_passe_root ma_base > ma_base.sql`
+
+**Lister l’ensemble des bases de données du serveur**
+ 
+*  En SQL, pour connaitre l’ensemble des bases de données du serveur, la commande suivante est utilisée :
+
+  `SHOW DATABASES;`
+
+ ![](http://www.it-connect.fr/wp-content-itc/uploads/2013/08/MySQLShowGrants02.png)
+  
+
+*  La commande mysql fournit la possibilité d’utiliser directement du SQL en utilisant l’option -e (execute) de la sorte :
+mysql -u root -p -e "show databases;"
+
+ ![](http://www.it-connect.fr/wp-content-itc/uploads/2013/08/MySQLShowGrants02.png)
+
+ Cela affiche le résultats brut de mysql. Pour l’utilisation simple dans un script on utilisera les options **-B** (qui enlève le formatage en colonne) et **-s** (qui enlève l’entête de colone). 
+
+*  Ainsi la commande :
+
+`mysql -u root --password=mot_de_passe_root -e "show databases;" -B -s`
+
+_Elle affiche un résultat utilisable par un script sans demander de mot de passe, comme :_
+
+* information_schema
+* base1
+* base2
+* base3
+* ...
 ***
 
 
