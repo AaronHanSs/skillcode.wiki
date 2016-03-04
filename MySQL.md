@@ -271,8 +271,8 @@ DELETE FROM Students
        AND FirstName='John';
 DELETE FROM Students;`
  
-pour plus de commandes et d'info :
-[cheat-sheet-MYSQL](:http://cse.unl.edu/~sscott/ShowFiles/SQL/CheatSheet/SQLCheatSheet.html) 
+pour plus de commandes et d'info voici une cheat sheet MYSQL : :http://cse.unl.edu/~sscott/ShowFiles/SQL/CheatSheet/SQLCheatSheet.html
+
 ***
 
 
