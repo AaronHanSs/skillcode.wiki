@@ -167,7 +167,7 @@ Exemple « toto » en VARCHAR(12) donne : 04"toto"
 ***
 
 
-# I] CREATE 
+## I] CREATE 
  * créer une base de données: 
    `CREATE DATABASE nom_de_la_db`  ou `CREATE DATABASE IF NOT EXISTS nom_de_la_db` (pour être sur de créer une db qui n'existe pas encore )
  * créér une table :
@@ -196,7 +196,7 @@ Exemple « toto » en VARCHAR(12) donne : 04"toto"
   ('Marielle', 'Ribeiro', 'Maillères', 27),
   ('Hilaire', 'Savary', 'Conie-Molitard', 58);`
 ***
-# II] READ
+## II] READ
 récupérer de la donnée à partir de la base de données, les tables, les colonnes ou les lignes dans les colonnes . Pour cela on utilise le « **SELECT** » en précisant la ou les colonnes , et « **FROM** » pour sélectionner les tables dans lesquelles se trouvent les colonnes. On peut aussi cibler les alias des colonnes et ajouter des conditions afin de filtrer nos recherches.  
 
 *  Sélectionner des colonnes d'une table :  
@@ -228,7 +228,7 @@ récupérer de la donnée à partir de la base de données, les tables, les colo
        HAVING Points > 10
         ORDER BY Cnt, Points DESC;`
 ***
-# III] UPDATE
+## III] UPDATE
 
 *  La syntaxe basique d’une requête utilisant UPDATE est la suivante :
  `UPDATE table
@@ -253,7 +253,7 @@ récupérer de la donnée à partir de la base de données, les tables, les colo
         WHERE StudentID=987654321 OR
       (MAJOR='Art' AND FirstName='Pete');`
 ***
-# V] DELETE
+## V] DELETE
 
 *  La syntaxe pour supprimer des lignes est la suivante :
  `DELETE FROM table
