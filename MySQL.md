@@ -270,7 +270,9 @@ DELETE FROM Students
         WHERE LastName like '%Smith%';
        AND FirstName='John';
 DELETE FROM Students;`
-
+ 
+pour plus de commandes et d'info :
+[cheat-sheet-MYSQL](:http://cse.unl.edu/~sscott/ShowFiles/SQL/CheatSheet/SQLCheatSheet.html) 
 ***
 
 
