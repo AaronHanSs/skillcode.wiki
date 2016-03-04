@@ -260,12 +260,9 @@ récupérer de la donnée à partir de la base de données, les tables, les colo
    WHERE condition`
 *  Supprimer la base de données:
 
-**Commande:**  `DELETE FROM table
+**Commande:**`DELETE FROM table
         [WHERE condition(s)];
-
-
-
-(Omit WHERE to delete all data)`
+(Omit WHERE to delete all data)`  
 
 **Exemple:** `DELETE FROM Students 
         WHERE LastName='Smith';
