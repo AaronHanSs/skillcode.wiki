@@ -272,7 +272,10 @@ DELETE FROM Students
 DELETE FROM Students;`
  
 pour plus de commandes et d'info voici une cheat sheet MYSQL : :http://cse.unl.edu/~sscott/ShowFiles/SQL/CheatSheet/SQLCheatSheet.html
+
+
 le Site MYSQL: http://sql.sh/
+
 ***
 #### Informations suplementaires
 
