@@ -300,7 +300,7 @@ le Site MYSQL: http://sql.sh/
   
 
 *  La commande mysql fournit la possibilité d’utiliser directement du SQL en utilisant l’option -e (execute) de la sorte :
-mysql -u root -p -e "show databases;"
+`mysql -u root -p -e "show databases;"`
 
  ![](http://www.it-connect.fr/wp-content-itc/uploads/2013/08/MySQLShowGrants02.png)
 
