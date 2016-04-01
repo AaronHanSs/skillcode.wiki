@@ -111,13 +111,15 @@
 1. Stopper le serveur web : `sudo service nginx stop`   
    cf les étapes 4 et 5 ci-dessus
 1. $ **`cd /opt/letsencrypt`**
-1. Tester le renouvellement par l'option --dry-run   
+1. [optionnel] Tester le renouvellement par l'option --dry-run   
    Cette étape réalise la mise à jour du client letsencrypt (renew est une nouvelle fonctionnalité)   
    >`./letsencrypt-auto renew --dry-run`   
    Si l'erreur suivante apparait :   
    > 2016-04-01 18:56:25,540:WARNING:letsencrypt.client:Registering without email!   
    ajouter le flag --agree-tos     
    >`./letsencrypt-auto renew --dry-run --agree-tos`
+1. Lancer le renouvellement du certificat :   
+   >`./letsencrypt-auto renew`   avec l'option  --agree-tos si nécessaire.
 1. relancez Nginx  **`sudo service nginx restart`**
 1. Tester votre site sur navigateur, puis rentrez l'URL dans    
    [https://www.ssllabs.com/ssltest/](https://www.ssllabs.com/ssltest/) 
