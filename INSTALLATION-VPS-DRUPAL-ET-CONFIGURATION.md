@@ -21,7 +21,7 @@ Lancer un navigateur internet et entrer l'adresse ipv4 de votre vps.
 
 9. Rendez vous dans l'onglet “configuration” si voyer le message suivant : “Un ou plusieurs problèmes ont été détectés dans votre installation Drupal. Vérifiez le tableau de bord d'administration pour plus d'information.”
 
-10. Cela veut tout simplement dire qu'il va falloir mettre a jour drupal. Sinon passez directement a l'étape suivante.
+10. Jetez donc un coup d'oeil sur le tableau de bord d'administration, si votre version de drupal n'est pas a jour allez a la rubrique "mise a jour drupal ci dessous. Sinon sautez allez a l'étape suivante.
 
 # MISE A JOUR DRUPAL : 
 
