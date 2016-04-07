@@ -2,7 +2,7 @@
 # Étape numéro 1
 
 
-Se rendre sur son espece client OVH et configurer son vps en drupal.
+Se rendre sur son espace client OVH et configurer son vps en drupal.
 
 Une fois le serveur configurer et le mail recu, on se connecte sur le serveur : `ssh root@vps000000.ovh.net`
 Lancer un navigateur internet et entrer l'adresse ipv4 de votre vps.
