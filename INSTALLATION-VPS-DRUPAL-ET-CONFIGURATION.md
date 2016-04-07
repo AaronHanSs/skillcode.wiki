@@ -21,9 +21,9 @@ Lancer un navigateur internet et entrer l'adresse ipv4 de votre vps.
 
 9. Rendez vous dans l'onglet “configuration” si voyer le message suivant : “Un ou plusieurs problèmes ont été détectés dans votre installation Drupal. Vérifiez le tableau de bord d'administration pour plus d'information.”
 
-10. Jetez donc un coup d'oeil sur le tableau de bord d'administration, si votre version de drupal n'est pas a jour allez a la rubrique "mise a jour drupal ci dessous. Sinon allez a l'étape suivante.
+10. Jetez donc un coup d'oeil sur le tableau de bord d'administration, si votre version de drupal n'est pas a jour allez a la rubrique "mise a jour drupal du corp drupal" ci dessous. Sinon allez a l'étape suivante.
 
-# MISE A JOUR DRUPAL : 
+# MISE A JOUR DU CORP DRUPAL : 
 
 1. On se rend donc sur le site officiel : https://www.drupal.org/project/drupal ,  choisissez la derniére version stable de drupal, puis télécharger la.
 
@@ -31,3 +31,22 @@ Lancer un navigateur internet et entrer l'adresse ipv4 de votre vps.
 
 3. Nous allons avoir besoin de filezilla, si il n'est pas installer sur votre machine rendez vous sur :
  https://github.com/Skill-Code/skillcode/wiki/Comment-configurer-un-serveur-VPS-OVH-Debian-8-Jessie , et descender a l'etape numéro 8.
+
+
+
+*****************************EN COURS DE REDACTION*******************************
+
+
+Avant toute manipulation nous allons mettre notre sites en mode maintenance, pour ce faire rendez vous sur l'interface drupal, cliquez sur l'onglet "configuration" et dans la rubrique développement cliquez sur "mode maintenance", cochez la case et enregistrer les modifications.
+
+# MISE A JOUR DES MODULES
+
+1. Mettre le site en mode maintenance.
+
+2. Effacer l'ancien dossier du module.
+
+3. Mettre le nouveau dossier du module.
+
+4. Lancer les scripts d'update en allant sur http://votresite.com/update.php (le lien est sur la page listant les modules).
+
+5. Remettre le site en ligne avant de se déconnecter.
