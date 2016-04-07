@@ -27,7 +27,7 @@ Lancer un navigateur internet et entrer l'adresse ipv4 de votre vps.
 
 1. On se rend donc sur le site officiel : https://www.drupal.org/project/drupal ,  choisissez la derniére version stable de drupal, puis télécharger la.
 
-2. Une fois telecharger decompresser drupal dans un coin de votre ordinateur, nous allons en avoir besoin par la suite.
+2. Une fois telecharger, decompresser drupal dans un coin de votre ordinateur, nous allons en avoir besoin par la suite.
 
 3. Nous allons avoir besoin de filezilla, si il n'est pas installer sur votre machine rendez vous sur :
  https://github.com/Skill-Code/skillcode/wiki/Comment-configurer-un-serveur-VPS-OVH-Debian-8-Jessie , et descender a l'etape numéro 8.
