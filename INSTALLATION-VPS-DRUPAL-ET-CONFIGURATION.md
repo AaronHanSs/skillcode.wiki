@@ -1,3 +1,4 @@
+*****************************EN COURS DE REDACTION*******************************
 
 # ÉTAPE NUMÉRO 1
 
@@ -32,12 +33,19 @@ Lancer un navigateur internet et entrer l'adresse ipv4 de votre vps.
 3. Nous allons avoir besoin de filezilla, si il n'est pas installer sur votre machine rendez vous sur :
  https://github.com/Skill-Code/skillcode/wiki/Comment-configurer-un-serveur-VPS-OVH-Debian-8-Jessie , et descender a l'etape numéro 8.
 
+4. Avant toute manipulation nous allons mettre notre sites en mode maintenance, pour ce faire rendez vous sur l'interface drupal, cliquez sur l'onglet "configuration" et dans la rubrique développement cliquez sur "mode maintenance", cochez la case et enregistrer les modifications.
+
+5. Sur filezilla entrer dans la case host l'adresse ipv4 de votre vps. Sur le mail que vous avez recu vous devriez avoir les id suivante : Utilisateur FTP et Mot de passe FTP. Entrez donc dans username sur filezilla l'username FTP et le mot de passe FTP dans password.
+
+6. Vous voici connecter a votre serveur, a gauche vous avez access au dossier et fichier sur votre machine. A droite les fichiers et dossiers de votre VPS. Choisissez donc en local le dossier drupal que nous avons télécharger et decompresser tout a l'heure.
+
+7. Sur la fenêtres basse de gauche vous voyer maintenant le contenu du dossier drupal ( en local ). Selectionner donc tout les fichiers et glisser les sur la fenêtres basse de droite a la place des anciens dossiers et fichiers de drupal sur le vps.
+
+8. Aprés quelques secondes les fichiers sont donc remplacer par la nouvelle version de drupal. Nous allons donc devoir Lancer les scripts d'update en allant sur http://votresite.com/update.php (le lien est sur la page listant les modules).
+
 
 
 *****************************EN COURS DE REDACTION*******************************
-
-
-Avant toute manipulation nous allons mettre notre sites en mode maintenance, pour ce faire rendez vous sur l'interface drupal, cliquez sur l'onglet "configuration" et dans la rubrique développement cliquez sur "mode maintenance", cochez la case et enregistrer les modifications.
 
 # MISE A JOUR DES MODULES
 
