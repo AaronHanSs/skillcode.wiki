@@ -24,7 +24,7 @@ Lancer un navigateur internet et entrer l'adresse ipv4 de votre vps.
 
 10. Jetez donc un coup d'oeil sur le tableau de bord d'administration, si votre version de drupal n'est pas a jour allez a la rubrique "mise a jour drupal du corp drupal" ci dessous. Sinon allez a l'étape suivante.
 
-# MISE A JOUR DU CORP DRUPAL : 
+# MISE A JOUR DU CORP DE DRUPAL : 
 
 1. On se rend donc sur le site officiel : https://www.drupal.org/project/drupal ,  choisissez la derniére version stable de drupal, puis télécharger la.
 
