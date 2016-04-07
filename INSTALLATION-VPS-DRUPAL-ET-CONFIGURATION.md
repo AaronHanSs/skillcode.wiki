@@ -1,9 +1,10 @@
-INSTALLATION DE VPS DRUPAL ET CONFIGURATION :
+
+# Étape numéro 1
+
 
 Se rendre sur son espece client OVH et configurer son vps en drupal.
 
-Une fois le serveur configurer et le mail recu, on se connecte sur le serveur : ssh root@adresse du vps
-
+Une fois le serveur configurer et le mail recu, on se connecte sur le serveur : `ssh root@vps000000.ovh.net`
 Lancer un navigateur internet et entrer l'adresse ipv4 de votre vps.
 
 Vous voila sur l'interface de drupal, cliquer sur créer un nouveau compte ,choisissez votre pseudo et renseignez  votre adresse mail.
@@ -22,7 +23,7 @@ Rendez vous dans l'onglet “configuration” si voyer le message suivant : “U
 
 cela veut tout simplement dire qu'il va falloir mettre a jour drupal. Sinon passez directement a l'étape suivante.
 
-MISE A JOUR DRUPAL : 
+# MISE A JOUR DRUPAL : 
 
 On se rend donc sur le site officiel : https://www.drupal.org/project/drupal ,  choisissez la derniére version stable de drupal, puis télécharger la.
 
