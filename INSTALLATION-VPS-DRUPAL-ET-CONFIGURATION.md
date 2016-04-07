@@ -43,6 +43,7 @@ Lancer un navigateur internet et entrer l'adresse ipv4 de votre vps.
 
 8. Aprés quelques secondes les fichiers sont donc remplacer par la nouvelle version de drupal. Votre VPS posséde désormais la bonne version de drupal.
 
+9. Enfin n'oublier pas de remettre votre site en ligne, rappelez vous "configuration => mode maintenance, puis décocher la case et enregistrez.
 
 *****************************EN COURS DE REDACTION*******************************
 
