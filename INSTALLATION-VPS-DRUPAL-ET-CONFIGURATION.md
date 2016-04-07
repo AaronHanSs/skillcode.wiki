@@ -41,8 +41,7 @@ Lancer un navigateur internet et entrer l'adresse ipv4 de votre vps.
 
 7. Sur la fenêtres basse de gauche vous voyer maintenant le contenu du dossier drupal ( en local ). Selectionner donc tout les fichiers et glisser les sur la fenêtres basse de droite a la place des anciens dossiers et fichiers de drupal sur le vps.
 
-8. Aprés quelques secondes les fichiers sont donc remplacer par la nouvelle version de drupal. Nous allons donc devoir Lancer les scripts d'update en allant sur http://votresite.com/update.php (le lien est sur la page listant les modules).
-
+8. Aprés quelques secondes les fichiers sont donc remplacer par la nouvelle version de drupal. Votre VPS posséde désormais la bonne version de drupal.
 
 
 *****************************EN COURS DE REDACTION*******************************
