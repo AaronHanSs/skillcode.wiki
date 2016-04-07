@@ -1,5 +1,5 @@
 
-# Étape numéro 1
+# ÉTAPE NUMÉRO 1
 
 
 1. Se rendre sur son espace client OVH et configurer son vps en drupal.
