@@ -47,7 +47,7 @@ Lancer un navigateur internet et entrer l'adresse ipv4 de votre vps.
 
 # BONUS
 
-## Une fois Drupal pret a l'emploi, vous aurais surement besoin par la suite d'utiliser certain module, voici comment les installer et les mettre a jour.
+### Une fois Drupal pret a l'emploi, vous aurais surement besoin par la suite d'utiliser certain module, voici comment les installer et les mettre a jour.
 
 # MISE A JOUR DES MODULES
 
