@@ -14,7 +14,7 @@ Ensuite il va vous demander si il doit configurer ou non la base de données pou
 À présent, on va devoir configurer un vhost pour pouvoir accéder à phpMyAdmin depuis un navigateur. 
 Ouvrez le fichier :
   **`/etc/nginx/sites-available/default`**
-  coller ceci à la fin juste avant la dernière } : 
+  coller ceci à la fin juste avant la dernière accolade ( } ) : 
   
     location /phpmyadmin {
         root /usr/share/;
