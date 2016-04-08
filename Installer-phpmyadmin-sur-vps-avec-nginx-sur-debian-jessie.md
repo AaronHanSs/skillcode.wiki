@@ -9,7 +9,7 @@ Dans le terminal,
 
 Il va vous demander quel serveur reconfigurer automatiquement. Il ne propose que apache2 ou lighttpd donc on ne coche rien et on valide.
 
-Ensuite il va vous demander si il doit configurer ou non la base de données pour phpmyadmin, mettez "oui" ou "yes", tapez le mot de passe MySQL de l’utilisateur que vous avez créé. Validez, il va vous demander un second mot de passe. Créez en un second (qui peut être le même que précédemment).
+Ensuite il va vous demander si il doit configurer ou non la base de données pour phpmyadmin, mettez "oui" ou "yes", tapez le mot de passe phpmyadmin de l’utilisateur que vous avez créé. Validez, il va vous demander un second mot de passe. Créez en un second (qui peut être le même que précédemment).
 
 À présent, on va devoir configurer un vhost pour pouvoir accéder à phpMyAdmin depuis un navigateur. 
 Ouvrez le fichier :
@@ -45,4 +45,4 @@ Ensuite restart nginx :
 Enfin accédez depuis votre navigateur : ` vps******.ovh.net/phpmyadmin `. 
 Si phpMyAdmin s’affiche, bravo. 
 
-  Connectez-vous avec les identifiants MySQL root que vous avez crées au début (*`username : root`*)
+  Connectez-vous avec les identifiants phpmyadmin root que vous avez crées au début (*`username : root`*)
