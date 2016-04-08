@@ -18,7 +18,7 @@ Ce wiki suppose que vous avez déjà un nom de domaine hébergé, que vous avez 
 
 3. `./letsencrypt-auto certonly --standalone`
 
-4. Dans la boîte de dialogue de letsencrypt, entrez le nom de votre sous-domaine au format : `sousdomaine.domaine.fr` (donc sans http ni www).
+4. Dans la boîte de dialogue de letsencrypt, entrez le nom de votre sous-domaine au format : `sousdomaine.domaine.fr` (donc **sans** http **ni** www).
 
 5. Changer la config par le fichier donné avec `sudo /etc/nginx/sites-available/sousdomaine.toto.fr` (cf Hachemi)
 
