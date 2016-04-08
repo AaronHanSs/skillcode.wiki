@@ -2,6 +2,8 @@
 
 Ce wiki suppose que vous avez déjà un nom de domaine hébergé, que vous avez créé votre sous-domaine et que vous avez déjà créé un certificat SSL avec Letsencrypt.
 
+Dans le cas contraire, consultez : https://github.com/Skill-Code/skillcode/wiki/Comment-configurer-un-serveur-VPS-OVH-Debian-8-Jessie
+
 
 ***
 
@@ -20,7 +22,7 @@ Ce wiki suppose que vous avez déjà un nom de domaine hébergé, que vous avez 
 
 4. Dans la boîte de dialogue de letsencrypt, entrez le nom de votre sous-domaine au format : `sousdomaine.domaine.fr` (donc **sans** http **ni** www).
 
-5. Changer la config par le fichier donné avec `sudo nano` (ou vim) `/etc/nginx/sites-available/sousdomaine.toto.fr` (cf Hachemi)
+5. Changer la config par le fichier donné (le Vhost) avec `sudo nano` (ou vim) `/etc/nginx/sites-available/sousdomaine.toto.fr` (cf Hachemi)
 
 6. Revenez dans votre dossier personnel 
 
