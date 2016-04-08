@@ -2,7 +2,15 @@
 
 Ce wiki suppose que vous avez déjà un nom de domaine hébergé, que vous avez créé votre sous-domaine et que vous avez déjà créé un certificat SSL avec Letsencrypt.
 
+
+***
+
+
 ! **_Ne pas re-générer de clef ssl_** !
+
+
+***
+
 
 1. Désactivez NGINX pour utiliser le port 80 : `sudo service nginx stop`
 
