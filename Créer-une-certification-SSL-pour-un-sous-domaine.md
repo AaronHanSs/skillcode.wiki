@@ -6,7 +6,7 @@ Ce wiki suppose que vous avez déjà un nom de domaine hébergé, que vous avez 
 ***
 
 
- **!_Ne pas re-générer de clef ssl_!** 
+ **! _Ne pas re-générer de clef ssl_ !** 
 
 
 ***
