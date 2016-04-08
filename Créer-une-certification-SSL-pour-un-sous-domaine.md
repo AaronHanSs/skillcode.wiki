@@ -22,7 +22,7 @@ Dans le cas contraire, consultez : https://github.com/Skill-Code/skillcode/wiki/
 
 4. Dans la boîte de dialogue de letsencrypt, entrez le nom de votre sous-domaine au format : `sousdomaine.domaine.fr` (donc **sans** http **ni** www).
 
-5. Changer la config par le fichier donné (le Vhost) avec `sudo nano` (ou vim) `/etc/nginx/sites-available/sousdomaine.toto.fr` 
+5. Changer la config par le fichier donné (le Vhost) avec `sudo nano` (ou vim) `/etc/nginx/sites-available/sousdomaine.toto.fr` (disponible à l'adresse : https://gist.github.com/HachemiH/704e0efff107575694aaf33159c20d5a)
 
 <script src="https://gist.github.com/HachemiH/704e0efff107575694aaf33159c20d5a.js"></script>
 
