@@ -24,3 +24,11 @@ aller dans `cd /etc/nginx/sites-enabled`
 et écrire `ln -s /etc/nginx/sites-available/exemple.julierouet.fr /etc/nginx/sites-enabled` pour créer un lien symbolique.
 
 Stoper nginx `sudo service nginx stop`
+
+aller dans `cd /opt/letsencrypt`
+
+et tapez cette commande `./letsencrypt-auto certonly --standalone`
+
+Entrer votre adresse e-mail, accepter la license, puis rentrer votre nom de domaine sous la forme exemple.julierouet.fr
+
+Changer la config du fichier donné avec `sudo nano /etc/nginx/sites-available/exemple.julierouet.fr`
