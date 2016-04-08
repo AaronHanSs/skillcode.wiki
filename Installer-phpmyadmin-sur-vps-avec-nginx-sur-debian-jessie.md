@@ -1,4 +1,4 @@
-###Installer phpmyadmin avec nginx sur debian jessie
+###Installer phpmyadmin sur vps avec nginx sur debian jessie
 
 Vérification que l'on a pas phpmyadmin sur site => **` adresse du site.fr/phpmyadmin`** => si message d'erreur, il faut le créer : 
 
