@@ -44,4 +44,5 @@ Ensuite restart nginx :
 
 Enfin accédez depuis votre navigateur à vps******.ovh.net/phpmyadmin. 
 Si phpMyAdmin s’affiche, bravo. 
-Connectez-vous avec les identifiants MySQL root que vous avez crées au début (**`username : root`**)
+
+  Connectez-vous avec les identifiants MySQL root que vous avez crées au début (**`username : root`*)
