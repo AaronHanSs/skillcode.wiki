@@ -39,6 +39,7 @@ Ouvrez le fichier :
     }
 
   
-
+ensuite restart nginx : 
+  **`sudo service nginx restart`** 
 
 
