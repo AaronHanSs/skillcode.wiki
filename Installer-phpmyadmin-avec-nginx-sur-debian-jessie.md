@@ -39,7 +39,9 @@ Ouvrez le fichier :
     }
 
   
-ensuite restart nginx : 
+Ensuite restart nginx : 
   **`sudo service nginx restart`** 
 
-
+Enfin accédez depuis votre navigateur à http://adresse du site.fr/phpmyadmin. 
+Si phpMyAdmin s’affiche, bravo. 
+Connectez-vous avec les identifiants MySQL root que vous avez crées au début.
