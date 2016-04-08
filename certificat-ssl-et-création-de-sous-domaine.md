@@ -1,8 +1,8 @@
-se connecter sur votre serveur
+1.se connecter sur votre serveur
 
 `sshjulierouet@vps....ovh.net`
 
-aller dans "sites-available" `cd /etc/nginx/sites-available`
+2.aller dans "sites-available" `cd /etc/nginx/sites-available`
 
 créer un dossier avec le bon nom de sous-domaine `sudo touch exemple.julierouet.fr`
 
@@ -32,3 +32,9 @@ et tapez cette commande `./letsencrypt-auto certonly --standalone`
 Entrer votre adresse e-mail, accepter la license, puis rentrer votre nom de domaine sous la forme exemple.julierouet.fr
 
 Changer la config du fichier donné avec `sudo nano /etc/nginx/sites-available/exemple.julierouet.fr`
+
+Enfin, se connecter sur son ecpace OVH, cliquez sur "nom de domaine", aller dans l'onglet "zone DNS" et cliquez sur "+ ajouter sous domaine".
+validez "ajouter une entrée dans la zone DNS" et "champ de pointage A".
+changez "cible" en renseignant mon adresse IP. "suivant" "suivant".
+
+maintenant quand vous tapez https://exemple.julierouet.fr, votre site s'affiche et https://exemple.julierouet.fr/index.html aussi ! Bravo
