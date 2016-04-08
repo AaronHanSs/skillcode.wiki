@@ -1,0 +1,1 @@
+Installer phpmyadmin avec nginx sur debian jessie
