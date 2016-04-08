@@ -24,7 +24,7 @@ Ce wiki suppose que vous avez déjà un nom de domaine hébergé, que vous avez 
 
 6. Revenez dans votre dossier personnel 
 
-7.Redémarrez nginx (`sudo service nginx start`)
+7. Redémarrez nginx (`sudo service nginx start`)
 
 8. Testez votre sous-domaine en https !
  
