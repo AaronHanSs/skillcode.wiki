@@ -1,6 +1,7 @@
 ###Installer phpmyadmin sur vps avec nginx sur debian jessie
 
-Vérification que l'on a pas phpmyadmin sur site => ` vps******.ovh.net/phpmyadmin` => si message d'erreur, il faut le créer : 
+Vérification que l'on a pas phpmyadmin sur site :
+  sur firefox => ` vps******.ovh.net/phpmyadmin` => si message d'erreur, il faut le créer : 
 
 Dans le terminal, se connecter au serveur (`ssh username@vps****.ovh.net`)
 
