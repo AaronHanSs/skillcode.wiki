@@ -2,7 +2,7 @@
 
 Vérification que l'on a pas phpmyadmin sur site => ` vps******.ovh.net/phpmyadmin` => si message d'erreur, il faut le créer : 
 
-Dans le terminal, 
+Dans le terminal, se connecter au serveur (ssh username@vps****.ovh.net)
 
    **`sudo apt-get update`**    
    **`sudo apt-get install phpmyadmin`**  
