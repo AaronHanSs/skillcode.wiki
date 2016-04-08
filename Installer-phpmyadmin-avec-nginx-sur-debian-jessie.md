@@ -1,11 +1,12 @@
 ##Installer phpmyadmin avec nginx sur debian jessie
 
-1. Vérification que l'on a pas phpmyadmin sur site => **` adresse du site.fr/phpmyadmin`** => si message d'erreur, il faut le créer : 
+Vérification que l'on a pas phpmyadmin sur site => **` adresse du site.fr/phpmyadmin`** => si message d'erreur, il faut le créer : 
 
-2. Dans le terminal, 
+Dans le terminal, 
 
    **`sudo apt-get update`**    
    **`sudo apt-get install phpmyadmin`**  
+
 Il va vous demander quel serveur reconfigurer automatiquement. Il ne propose que apache2 ou lighttpd donc on ne coche rien et on valide.
 
 Ensuite il va vous demander si il doit configurer ou non la base de données pour phpmyadmin, mettez "oui" ou "yes", tapez le mot de passe MySQL de l’utilisateur root. Validez, il va vous demander un second mot de passe. Pour celui-là vous n’êtes pas obligés de rentrer quelque chose, le mot de passe sera généré automatiquement.
@@ -13,8 +14,8 @@ Ensuite il va vous demander si il doit configurer ou non la base de données pou
 À présent, on va devoir configurer un vhost pour pouvoir accéder à phpMyAdmin depuis un navigateur. 
 Ouvrez le fichier :
   **`/etc/nginx/sites-available/default`**
-  coller ceci à la fin juste avant la dernière } : 
-  **`    location /phpmyadmin {
+  coller ceci à la fin juste **`avant la dernière }**` : 
+  **`location /phpmyadmin {
         root /usr/share/;
         index index.php index.html index.htm;
         
