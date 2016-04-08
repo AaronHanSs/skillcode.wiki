@@ -12,7 +12,11 @@ Ce wiki suppose que vous avez déjà un nom de domaine hébergé, que vous avez 
 
 4. Dans la boîte de dialogue de letsencrypt, entrez le nom de votre sous-domaine au format : `sousdomaine.domaine.fr` (donc sans http ni www).
 
-5. Changer la config par le fichier donné avec `sudo /etc/nginx/sites-available/toto.fr` avec : 
+5. Changer la config par le fichier donné avec `sudo /etc/nginx/sites-available/toto.fr` (cf Hachemi)
 
+6. Revenez dans votre dossier personnel 
 
+7.Redémarrez nginx (`sudo service nginx start`)
+
+8. Testez votre sous-domaine en https !
  
