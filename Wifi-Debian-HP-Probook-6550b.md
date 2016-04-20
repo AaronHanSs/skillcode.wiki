@@ -4,16 +4,20 @@
     deb http://security.debian.org/ jessie/updates main contrib non-free
 
 2) Update apt:
-`sudo apt-get update`
+
+    sudo apt-get update
 
 3) Installer les packages nécessaire :
-`apt-get install linux-headers-$(uname -r|sed 's,[^-]*-[^-]*-,,') broadcom-sta-dkms`
+    
+    apt-get install linux-headers-$(uname -r|sed 's,[^-]*-[^-]*-,,') broadcom-sta-dkms
 
 4) Unload les modules pas nécessaires :
-`modprobe -r b44 b43 b43legacy ssb`
+
+    modprobe -r b44 b43 b43legacy ssb
 
 5) Load wl module: 
-`modprobe wl`
+    
+    modprobe wl
 
 Reboot, Enjoy !!!
 
