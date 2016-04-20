@@ -22,6 +22,7 @@
 Reboot, Enjoy !!!
 
 
+
 En cas de message d'erreur au démarrage qui dit : 
 
     iwlwifi firmware: failed to load iwlwifi-6000-4.ucode
