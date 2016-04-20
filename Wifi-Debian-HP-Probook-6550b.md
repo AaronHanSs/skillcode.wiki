@@ -18,6 +18,13 @@
 Reboot, Enjoy !!!
 
 
+En cas de message d'erreur au démarrage qui dit : 
+    iwlwifi firmware: failed to load iwlwifi-6000-4.ucode
+
+Il faut installer le paquet du firmware iwlwifi :+1: 
+    sudo apt-get update
+    sudo apt-get install firmware-iwlwifi
+
 NOTES: 
 Pour connaitre le modèle de sa carte Wifi : 
 `lspci -nn | grep -i wireless`
