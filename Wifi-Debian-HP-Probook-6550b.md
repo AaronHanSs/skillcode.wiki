@@ -1,4 +1,4 @@
-1) Ajouter les composants "non-free" dans /etc/apt/sources.list :+1: 
+1) Ajouter les composants "non-free" dans /etc/apt/sources.list : 
 
     deb http://ftp.us.debian.org/debian/ jessie main contrib  non-free
     deb http://security.debian.org/ jessie/updates main contrib non-free
