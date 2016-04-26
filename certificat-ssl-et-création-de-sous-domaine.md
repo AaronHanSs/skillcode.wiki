@@ -1,8 +1,6 @@
 #Création d'un sous domaine avec certificat SSL
 ##Créer un sous domaine
-1. Se connecter sur votre serveur
-
-`ssh toto@vps....ovh.net`
+1. Se connecter sur votre serveur `ssh toto@vps....ovh.net`
 
 2. Aller dans "sites-available" `cd /etc/nginx/sites-available`
 
