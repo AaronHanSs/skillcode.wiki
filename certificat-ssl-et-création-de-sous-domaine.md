@@ -24,22 +24,6 @@ et un fichier `touch toto.html` dans lequel on écrit n'importe quoi pour tester
 aller dans `cd /etc/nginx/sites-enabled`
 et écrire `ln -s /etc/nginx/sites-available/sousdomaine.domaine.fr /etc/nginx/sites-enabled` pour créer un lien symbolique.
 
-Stoper nginx `sudo service nginx stop`
-
-aller dans `cd /opt/letsencrypt`
-
-et tapez cette commande `./letsencrypt-auto certonly --standalone`
-
-Entrer votre adresse e-mail, accepter la license, puis rentrer votre nom de domaine sous la forme exemple.julierouet.fr
-
-Changer la config du fichier donné avec `sudo nano /etc/nginx/sites-available/sousdomaine.domaine.fr`
-
-Enfin, se connecter sur son ecpace OVH, cliquez sur "nom de domaine", aller dans l'onglet "zone DNS" et cliquez sur "+ ajouter sous domaine".
-validez "ajouter une entrée dans la zone DNS" et "champ de pointage A".
-changez "cible" en renseignant mon adresse IP. "suivant" "suivant".
-
-maintenant quand vous tapez https://sousdomaine.domaine.fr, votre site s'affiche et https://sousdomaine.domaine.fr/index.html aussi ! Bravo
-
 # Créer une certification SSL pour un sous-domaine
 
 Ce wiki suppose que vous avez déjà un nom de domaine hébergé, que vous avez créé votre sous-domaine et que vous avez déjà créé un certificat SSL avec Letsencrypt.
@@ -73,4 +57,12 @@ Dans le cas contraire, consultez : https://github.com/Skill-Code/skillcode/wiki/
 7. Redémarrez nginx (`sudo service nginx start`)
 
 8. Testez votre sous-domaine en https !
+
+# Etape finale
+
+Se connecter sur son ecpace OVH, cliquez sur "nom de domaine", aller dans l'onglet "zone DNS" et cliquez sur "+ ajouter sous domaine".
+validez "ajouter une entrée dans la zone DNS" et "champ de pointage A".
+changez "cible" en renseignant mon adresse IP. "suivant" "suivant".
+
+maintenant quand vous tapez https://sousdomaine.domaine.fr, votre site s'affiche et https://sousdomaine.domaine.fr/index.html aussi ! Bravo
  
