@@ -1,7 +1,8 @@
-#Créer un sous domaine
+#Création d'un sous domaine avec certificat SSL
+##Créer un sous domaine
 1.se connecter sur votre serveur
 
-`sshjulierouet@vps....ovh.net`
+`ssh toto@vps....ovh.net`
 
 2.aller dans "sites-available" `cd /etc/nginx/sites-available`
 
@@ -24,7 +25,7 @@ et un fichier `touch toto.html` dans lequel on écrit n'importe quoi pour tester
 aller dans `cd /etc/nginx/sites-enabled`
 et écrire `ln -s /etc/nginx/sites-available/sousdomaine.domaine.fr /etc/nginx/sites-enabled` pour créer un lien symbolique.
 
-# Créer une certification SSL pour un sous-domaine
+## Créer une certification SSL pour un sous-domaine
 
 Ce wiki suppose que vous avez déjà un nom de domaine hébergé, que vous avez créé votre sous-domaine et que vous avez déjà créé un certificat SSL avec Letsencrypt.
 
@@ -58,7 +59,7 @@ Dans le cas contraire, consultez : https://github.com/Skill-Code/skillcode/wiki/
 
 8. Testez votre sous-domaine en https !
 
-# Etape finale
+## Etape finale
 
 Se connecter sur son ecpace OVH, cliquez sur "nom de domaine", aller dans l'onglet "zone DNS" et cliquez sur "+ ajouter sous domaine".
 validez "ajouter une entrée dans la zone DNS" et "champ de pointage A".
