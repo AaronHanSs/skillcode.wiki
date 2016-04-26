@@ -1,12 +1,12 @@
 #Création d'un sous domaine avec certificat SSL
 ##Créer un sous domaine
-1.se connecter sur votre serveur
+1. se connecter sur votre serveur
 
 `ssh toto@vps....ovh.net`
 
-2.aller dans "sites-available" `cd /etc/nginx/sites-available`
+2. aller dans "sites-available" `cd /etc/nginx/sites-available`
 
-créer un dossier avec le bon nom de sous-domaine `sudo touch sousdomaine.domaine.fr`
+3. créer un dossier avec le bon nom de sous-domaine `sudo touch sousdomaine.domaine.fr`
 
 puis, pour modifier et configurer le sous-domaine, on entre dans le fichier `sudo nano sousdomaine.domaine.fr`
 
@@ -18,11 +18,11 @@ on change tous les "toto" par vos adresses.
 
 On change aussi au niveau de root, on met le chemin de localisation de notre site sur le vps `root/home/domaine/sousdomaine` mon site sousdomaine se situe dans le dossier domaine qui se situe à la racine de mon vps.
 
-Puis, créer un dossier à la racine du serveur `mkdir exemple`
+4. Puis, créer un dossier à la racine du serveur `mkdir exemple`
 
 et un fichier `touch toto.html` dans lequel on écrit n'importe quoi pour tester `sudo nano toto.htlm` "est-ce que ce site fonctionne"
 
-aller dans `cd /etc/nginx/sites-enabled`
+5. aller dans `cd /etc/nginx/sites-enabled`
 et écrire `ln -s /etc/nginx/sites-available/sousdomaine.domaine.fr /etc/nginx/sites-enabled` pour créer un lien symbolique.
 
 ## Créer une certification SSL pour un sous-domaine
