@@ -4,11 +4,7 @@
 
 2. Aller dans "sites-available" `cd /etc/nginx/sites-available`
 
-3. Créer un dossier avec le bon nom de sous-domaine `sudo touch sousdomaine.domaine.fr`
-
-puis, pour modifier et configurer le sous-domaine, on entre dans le fichier `sudo nano sousdomaine.domaine.fr`
-
-il faut coller le fichier toto.fr qu'Hachemi avait envoyé en message crypté quand on avait configuré nos serveurs.
+3. Créer un dossier avec le bon nom de sous-domaine `sudo touch sousdomaine.domaine.fr`  puis, pour modifier et configurer le sous-domaine, on entre dans le fichier `sudo nano sousdomaine.domaine.fr`  il faut coller le fichier toto.fr qu'Hachemi avait envoyé en message crypté quand on avait configuré nos serveurs.
 
 dedans il faut modifier les adresse, au lieu de "toto.fr" et "www.toto.fr", on met juste "sousdomaine.domaine.fr"
 
