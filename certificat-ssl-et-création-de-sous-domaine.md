@@ -46,7 +46,7 @@ Dans le cas contraire, consultez : https://github.com/Skill-Code/skillcode/wiki/
 
 ## Etape finale
 
-Se connecter sur son ecpace OVH, cliquez sur "nom de domaine", aller dans l'onglet "zone DNS" et cliquez sur "+ ajouter sous domaine".
+Se connecter sur son espace OVH, cliquez sur "nom de domaine", aller dans l'onglet "zone DNS" et cliquez sur "+ ajouter sous domaine".
 validez "ajouter une entrée dans la zone DNS" et "champ de pointage A".
 changez "cible" en renseignant mon adresse IP. "suivant" "suivant".
 
