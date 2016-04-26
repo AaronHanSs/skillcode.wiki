@@ -12,7 +12,7 @@ il faut coller le fichier toto.fr qu'Hachemi avait envoyé en message crypté qu
 
 dedans il faut modifier les adresse, au lieu de "toto.fr" et "www.toto.fr", on met juste "exemple.julierouet.fr"
 
-on change à chaque fois qu'il y a toto qui ramène sa gueule.
+on change tous les "toto" par vos adresses.
 
 On change aussi au niveau de root, on met le chemin de localisation de notre site sur le vps `root/home/julierouet/exemple` mon site exemple se situe dans le dossier julierouet qui se situe à la racine de mon vps.
 
