@@ -4,7 +4,7 @@
 
 2. Aller dans "sites-available" `cd /etc/nginx/sites-available`
 
-3. Créer un dossier avec le bon nom de sous-domaine `sudo touch sousdomaine.domaine.fr`  puis, pour modifier et configurer le sous-domaine, on entre dans le fichier `sudo nano sousdomaine.domaine.fr`  il faut coller le fichier toto.fr qu'Hachemi avait envoyé en message crypté quand on avait configuré nos serveurs. Dedans il faut modifier les adresse, au lieu de "toto.fr" et "www.toto.fr", on met juste "sousdomaine.domaine.fr", on change tous les "toto" par vos adresses.  On change aussi au niveau de root, on met le chemin de localisation de notre site sur le vps `root/home/domaine/sousdomaine` mon site sousdomaine se situe dans le dossier domaine qui se situe à la racine de mon vps.
+3. Créer un dossier avec le bon nom de sous-domaine `sudo touch sousdomaine.domaine.fr`  puis, pour modifier et configurer le sous-domaine, on entre dans le fichier `sudo nano sousdomaine.domaine.fr`, il faut coller le fichier toto.fr qu'Hachemi avait envoyé en message crypté quand on avait configuré nos serveurs. Dedans il faut modifier les adresse, au lieu de "toto.fr" et "www.toto.fr", on met juste "sousdomaine.domaine.fr", on change tous les "toto" par vos adresses.  On change aussi au niveau de root, on met le chemin de localisation de notre site sur le vps `root/home/domaine/sousdomaine` mon site sousdomaine se situe dans le dossier domaine qui se situe à la racine de mon vps.
 
 4. Puis, créer un dossier à la racine du serveur `mkdir exemple` et un fichier `touch toto.html` dans lequel on écrit n'importe quoi pour tester `sudo nano toto.htlm` "est-ce que ce site fonctionne"
 
