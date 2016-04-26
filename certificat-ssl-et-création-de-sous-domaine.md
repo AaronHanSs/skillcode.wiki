@@ -1,7 +1,7 @@
 #Création d'un sous domaine avec certificat SSL
 ##Créer un sous domaine
 
-1. Se connecter sur son espace OVH, cliquez sur "nom de domaine", aller dans l'onglet "zone DNS" et cliquez sur "+ ajouter sous domaine".Validez "ajouter une entrée dans la zone DNS" et "champ de pointage A". Changez "cible" en renseignant mon adresse IP. "suivant" "suivant".
+1. Se connecter sur son espace **OVH**, cliquez sur "nom de domaine", aller dans l'onglet "zone DNS" et cliquez sur "+ ajouter sous domaine".Validez "ajouter une entrée dans la zone DNS" et "champ de pointage A". Changez "cible" en renseignant mon adresse IP. "suivant" "suivant".
 
 2. Se connecter sur votre serveur `ssh toto@vps....ovh.net`
 
@@ -49,5 +49,5 @@ Dans le cas contraire, consultez : https://github.com/Skill-Code/skillcode/wiki/
 
 ## Etape finale
 
-aintenant quand vous tapez https://sousdomaine.domaine.fr, votre site s'affiche et https://sousdomaine.domaine.fr/index.html aussi ! Bravo
+Maintenant quand vous tapez https://sousdomaine.domaine.fr, votre site s'affiche et https://sousdomaine.domaine.fr/index.html aussi ! Bravo
  
