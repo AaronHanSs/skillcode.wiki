@@ -16,12 +16,9 @@ on change tous les "toto" par vos adresses.
 
 On change aussi au niveau de root, on met le chemin de localisation de notre site sur le vps `root/home/domaine/sousdomaine` mon site sousdomaine se situe dans le dossier domaine qui se situe à la racine de mon vps.
 
-4. Puis, créer un dossier à la racine du serveur `mkdir exemple`
+4. Puis, créer un dossier à la racine du serveur `mkdir exemple` et un fichier `touch toto.html` dans lequel on écrit n'importe quoi pour tester `sudo nano toto.htlm` "est-ce que ce site fonctionne"
 
-et un fichier `touch toto.html` dans lequel on écrit n'importe quoi pour tester `sudo nano toto.htlm` "est-ce que ce site fonctionne"
-
-5. Aller dans `cd /etc/nginx/sites-enabled`
-et écrire `ln -s /etc/nginx/sites-available/sousdomaine.domaine.fr /etc/nginx/sites-enabled` pour créer un lien symbolique.
+5. Aller dans `cd /etc/nginx/sites-enabled` et écrire `ln -s /etc/nginx/sites-available/sousdomaine.domaine.fr /etc/nginx/sites-enabled` pour créer un lien symbolique.
 
 ## Créer une certification SSL pour un sous-domaine
 
