@@ -1,14 +1,17 @@
 #Création d'un sous domaine avec certificat SSL
 ##Créer un sous domaine
-1. Se connecter sur votre serveur `ssh toto@vps....ovh.net`
 
-2. Aller dans "sites-available" `cd /etc/nginx/sites-available`
+1. Se connecter sur son espace OVH, cliquez sur "nom de domaine", aller dans l'onglet "zone DNS" et cliquez sur "+ ajouter sous domaine".Validez "ajouter une entrée dans la zone DNS" et "champ de pointage A". Changez "cible" en renseignant mon adresse IP. "suivant" "suivant".
 
-3. Créer un dossier avec le bon nom de sous-domaine `sudo touch sousdomaine.domaine.fr`  puis, pour modifier et configurer le sous-domaine, on entre dans le fichier `sudo nano sousdomaine.domaine.fr`, il faut coller le fichier toto.fr qu'Hachemi avait envoyé en message crypté quand on avait configuré nos serveurs. Dedans il faut modifier les adresse, au lieu de "toto.fr" et "www.toto.fr", on met juste "sousdomaine.domaine.fr", on change tous les "toto" par vos adresses.  On change aussi au niveau de root, on met le chemin de localisation de notre site sur le vps `root/home/domaine/sousdomaine` mon site sousdomaine se situe dans le dossier domaine qui se situe à la racine de mon vps.
+2. Se connecter sur votre serveur `ssh toto@vps....ovh.net`
 
-4. Puis, créer un dossier à la racine du serveur `mkdir exemple` et un fichier `touch toto.html` dans lequel on écrit n'importe quoi pour tester `sudo nano toto.htlm` "est-ce que ce site fonctionne"
+3. Aller dans "sites-available" `cd /etc/nginx/sites-available`
 
-5. Aller dans `cd /etc/nginx/sites-enabled` et écrire `ln -s /etc/nginx/sites-available/sousdomaine.domaine.fr /etc/nginx/sites-enabled` pour créer un lien symbolique.
+4. Créer un dossier avec le bon nom de sous-domaine `sudo touch sousdomaine.domaine.fr`  puis, pour modifier et configurer le sous-domaine, on entre dans le fichier `sudo nano sousdomaine.domaine.fr`, il faut coller le fichier toto.fr qu'Hachemi avait envoyé en message crypté quand on avait configuré nos serveurs. Dedans il faut modifier les adresse, au lieu de "toto.fr" et "www.toto.fr", on met juste "sousdomaine.domaine.fr", on change tous les "toto" par vos adresses.  On change aussi au niveau de root, on met le chemin de localisation de notre site sur le vps `root/home/domaine/sousdomaine` mon site sousdomaine se situe dans le dossier domaine qui se situe à la racine de mon vps.
+
+5. Puis, créer un dossier à la racine du serveur `mkdir exemple` et un fichier `touch toto.html` dans lequel on écrit n'importe quoi pour tester `sudo nano toto.htlm` "est-ce que ce site fonctionne"
+
+6. Aller dans `cd /etc/nginx/sites-enabled` et écrire `ln -s /etc/nginx/sites-available/sousdomaine.domaine.fr /etc/nginx/sites-enabled` pour créer un lien symbolique.
 
 ## Créer une certification SSL pour un sous-domaine
 
@@ -46,9 +49,5 @@ Dans le cas contraire, consultez : https://github.com/Skill-Code/skillcode/wiki/
 
 ## Etape finale
 
-Se connecter sur son espace OVH, cliquez sur "nom de domaine", aller dans l'onglet "zone DNS" et cliquez sur "+ ajouter sous domaine".
-validez "ajouter une entrée dans la zone DNS" et "champ de pointage A".
-changez "cible" en renseignant mon adresse IP. "suivant" "suivant".
-
-maintenant quand vous tapez https://sousdomaine.domaine.fr, votre site s'affiche et https://sousdomaine.domaine.fr/index.html aussi ! Bravo
+aintenant quand vous tapez https://sousdomaine.domaine.fr, votre site s'affiche et https://sousdomaine.domaine.fr/index.html aussi ! Bravo
  
