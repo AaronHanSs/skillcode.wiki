@@ -19,7 +19,47 @@ La commande s'utilise de la façon suivante :
  **Recherche par nom:**
 
 On utilise le paramètre _-name_
-ex: find -name "nom_du_fichier"
+
+ex: _find -name "nom_du_fichier"_ ---> Le terminal va indiquer le chemin du fichier.
+
+Pour rechercher dans un dossier: _find /Documents/ -name "nom_du_fichier"_
+
+sur tout le disque : _find / -name " "_
+
+
+**Recherche par taille:** _-size_
+
+
+ex: _find -size +10M_  ---> recherche tout les fichiers de plus de 10M.
+
+On peut également utiliser k (ko), G (Go) ... Ainsi que le signe "-" à la place de "+".
+
+### **Autres paramètres pour utilisation basique:**
+
+**Chercher par date d'accès:** _-atime_
+
+ex: _find -name "*.odt" -atime -7_  ---> permet de rechercher tous les fichier .odt ouverts durant les 7 derniers jours.
+
+**Chercher uniquement des fichier ou dossier:**
+
+_-type d_ : chercher uniquement des dossier.
+
+_-type f_ : chercher uniquement des fichiers.
+
+## **Utilisation avancée:**
+
+L'utilisation avancée permet d'effectuer une action avec les fichiers trouvés.
+
+**Suprimmer les fichier trouvés:** _-delete_
+
+ex: _find -name "*.jpg" -delete_  ---> Supprime tous les fichiers jpg trouvés par _find_
+
+
+
+
+
+
+
 
 
 
