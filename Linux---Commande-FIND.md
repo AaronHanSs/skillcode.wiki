@@ -66,6 +66,8 @@ _find   -name "*.jpg" -exec chmod 600 {} \;_
 
 ----> \; indique la fin de la commande, obligatoire.
 
+----------------------------------------------------------------------------------------------------------------------
+
 
 Réalisé par Etienne.
 
