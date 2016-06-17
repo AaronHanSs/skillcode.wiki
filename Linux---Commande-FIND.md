@@ -62,7 +62,7 @@ Imaginons que je souhaite mettre un chmod à 600 pour chacun de mes fichiers « 
 
 _find   -name "*.jpg" -exec chmod 600 {} \;_
 
-----> Remplacer {} par le com du fichier.
+----> Remplacer {} par le nom du fichier.
 
 ----> \; indique la fin de la commande, obligatoire.
 
