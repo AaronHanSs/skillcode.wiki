@@ -54,6 +54,25 @@ L'utilisation avancée permet d'effectuer une action avec les fichiers trouvés.
 
 ex: _find -name "*.jpg" -delete_  ---> Supprime tous les fichiers jpg trouvés par _find_
 
+**Appeler une commande**
+
+_-exec_ appelle une commande qui effectuera une action sur les fichiers trouvés
+
+Imaginons que je souhaite mettre un chmod à 600 pour chacun de mes fichiers « jpg », pour que je sois le seul à pouvoir les lire :
+
+_find   -name "*.jpg" -exec chmod 600 {} \;_
+
+----> Remplacer {} par le com du fichier.
+
+----> \; indique la fin de la commande, obligatoire.
+
+
+Réalisé par Etienne.
+
+Une erreure ? Une suggestion ? N'hesitez pas à modifier le wiki ou [contactez moi](etdhennin@gmail.com).
+
+Source et information complémentaire sur [OpenClassrooms](https://openclassrooms.com/courses/reprenez-le-controle-a-l-aide-de-linux/rechercher-des-fichiers).
+
 
 
 
